@@ -1,0 +1,114 @@
+{
+  "lessons": {
+    "01.1": {
+      "status": "integrated",
+      "commit": "1e97d863b1619082d95e28bf1f0d647e9f5e5b59",
+      "rendererCommit": "2aa68b72510262529f5b64535fefbd27a7737c4d",
+      "limitations": [
+        "Browser interaction and live deployment not tested",
+        "Source URLs and textbook chapter alignment not independently verified",
+        "Mechanism layout is clickable edge rows rather than full graph; model remains scaffold slider"
+      ]
+    },
+    "01.2": {
+      "status": "scaffold"
+    },
+    "01.3": {
+      "status": "scaffold"
+    },
+    "02.1": {
+      "status": "scaffold"
+    },
+    "02.2": {
+      "status": "scaffold"
+    },
+    "02.3": {
+      "status": "scaffold"
+    },
+    "02.4": {
+      "status": "scaffold"
+    },
+    "02.5": {
+      "status": "scaffold"
+    },
+    "03.1": {
+      "status": "scaffold"
+    },
+    "03.2": {
+      "status": "scaffold"
+    },
+    "03.3": {
+      "status": "scaffold"
+    },
+    "03.4": {
+      "status": "scaffold"
+    },
+    "04.1": {
+      "status": "scaffold"
+    },
+    "04.2": {
+      "status": "scaffold"
+    },
+    "04.3": {
+      "status": "scaffold"
+    },
+    "04.4": {
+      "status": "scaffold"
+    },
+    "05.1": {
+      "status": "scaffold"
+    },
+    "05.2": {
+      "status": "scaffold"
+    },
+    "05.3": {
+      "status": "scaffold"
+    },
+    "05.4": {
+      "status": "scaffold"
+    },
+    "06.1": {
+      "status": "scaffold"
+    },
+    "06.2": {
+      "status": "scaffold"
+    },
+    "06.3": {
+      "status": "scaffold"
+    },
+    "06.4": {
+      "status": "scaffold"
+    },
+    "06.5": {
+      "status": "scaffold"
+    },
+    "07.1": {
+      "status": "scaffold"
+    },
+    "07.2": {
+      "status": "scaffold"
+    },
+    "07.3": {
+      "status": "scaffold"
+    },
+    "08.1": {
+      "status": "scaffold"
+    },
+    "08.2": {
+      "status": "scaffold"
+    },
+    "08.3": {
+      "status": "scaffold"
+    },
+    "08.4": {
+      "status": "scaffold"
+    }
+  },
+  "next": "01.2",
+  "checks": {
+    "lessonCount": 32,
+    "edges": 8,
+    "quiz": 5,
+    "issues": []
+  }
+}
