@@ -1,14 +1,25 @@
 {
   "lessons": {
     "01.1": {
-      "status": "integrated",
+      "status": "revision_drafted",
       "commit": "1e97d863b1619082d95e28bf1f0d647e9f5e5b59",
       "rendererCommit": "96d0824cfdcb99e9abbcd60abc50fa2ad293261a",
       "limitations": [
         "Chromium local component fixture tested at 1440px and 390px; inspected diagram screenshots and exercised controls. Full deployed page not verified.",
         "Source URLs and textbook chapter alignment not independently verified."
       ],
-      "visualQA": "local_component_pass_deployment_pending"
+      "visualQA": "prior_version_only",
+      "knowledgeDesign": {
+        "path": "docs/lessons/01.1-knowledge.md",
+        "commit": "58a1adec143f1c29a34b546cdebc379359bb53f0",
+        "status": "drafted_self_reviewed",
+        "remaining": [
+          "Full textbook section verification",
+          "Actual empirical data extraction and chart",
+          "Further review of accounting conventions and coverage"
+        ]
+      },
+      "presentationQA": "pending_revision"
     },
     "01.2": {
       "status": "scaffold"
