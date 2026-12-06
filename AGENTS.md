@@ -1,0 +1,9 @@
+# Macro Atlas authoring workflow
+
+Read docs/SPEC.md and curriculum.js. The 32 existing cards are a scaffold, not finished lessons. Work one lesson at a time, independently of chat history. Chinese prose with English terminology. Use Blanchard 8e as conceptual spine, verify sources and distinguish supplementary material.
+
+For each lesson create lessons/<id>.js with a structured object (or register it in window.MACRO_DEEP_LESSONS), containing objectives, prerequisites, substantive sections, equations and derivations, explicit assumptions, clickable mechanism nodes and individually explained directed edges, feedbacks, model definitions with units and valid parameter domains, empirical case with dated sources, counterexamples, at least five questions with answers and rationale, related lesson IDs. Avoid invented citations or figures. Distinguish identities, behavior, equilibrium and evidence. Target depth comparable to the original 01.1 lesson, not a card.
+
+Integrate with index.html so completed lessons actually render in the existing website. Preserve existing features and other lessons. Prefer separate per-lesson scripts and shared renderer; no AI API or external dependencies. Never publish private user information. Verify source links, numerical model boundaries, script syntax, navigation and rendering where possible. Record limitations honestly.
+
+Maintain progress.json as the durable ledger with each lesson status (scaffold, drafted, reviewed, integrated), commit references where available, and unresolved issues. Only mark integrated when content and renderer are committed and verified readable. Resume first unfinished lesson each run; don't overwrite another run's work. After all 32, perform cross-course consistency and browser checks, then record final review. Do not claim completion if checks were not performed.
