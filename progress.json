@@ -3,12 +3,12 @@
     "01.1": {
       "status": "integrated",
       "commit": "1e97d863b1619082d95e28bf1f0d647e9f5e5b59",
-      "rendererCommit": "2aa68b72510262529f5b64535fefbd27a7737c4d",
+      "rendererCommit": "96d0824cfdcb99e9abbcd60abc50fa2ad293261a",
       "limitations": [
-        "Browser interaction and live deployment not tested",
-        "Source URLs and textbook chapter alignment not independently verified",
-        "Mechanism layout is clickable edge rows rather than full graph; model remains scaffold slider"
-      ]
+        "Chromium local component fixture tested at 1440px and 390px; inspected diagram screenshots and exercised controls. Full deployed page not verified.",
+        "Source URLs and textbook chapter alignment not independently verified."
+      ],
+      "visualQA": "local_component_pass_deployment_pending"
     },
     "01.2": {
       "status": "scaffold"
@@ -104,7 +104,7 @@
       "status": "scaffold"
     }
   },
-  "next": "01.2",
+  "next": "01.1",
   "checks": {
     "lessonCount": 32,
     "edges": 8,
