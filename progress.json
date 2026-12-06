@@ -11,14 +11,14 @@
       "visualQA": "prior_version_only",
       "knowledgeDesign": {
         "path": "docs/lessons/01.1-knowledge.md",
-        "commit": "410809e21562bd125a2da1c2c3a44f6b792f6796",
-        "status": "drafted_self_reviewed",
+        "commit": "57f4bb01ed5531609249fe039593360645479bdf",
+        "status": "core_self_review_pass_detail_verification_pending",
         "empiricalData": "BEA 2020-05-29 release verified; five monthly observations of DPI/PCE growth and April saving rate",
         "remaining": [
-          "Textbook body and SNA definitions verification",
-          "Matched international comparison if useful",
-          "Final content gate and presentation design"
-        ]
+          "Verify detailed pension/FISIM and national accounts provisions; full textbook unavailable",
+          "Close formal content gate, then presentation mapping and implementation"
+        ],
+        "reviewRounds": 4
       },
       "presentationQA": "pending_revision"
     },
