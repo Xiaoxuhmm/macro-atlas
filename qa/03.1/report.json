@@ -1,0 +1,248 @@
+{
+  "id": "03.1",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=03.1#/03.1",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "劳动力市场全景：流量决定失业，WS–PS 决定中期失业率",
+          "kind": "diagram",
+          "clicked": 32,
+          "uniquePanels": 32,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "两态流量模型：u* = s/(s+f)",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "JOLTS 流量记账：2019-12 对比 2020-04",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "工资设定链（M1）：失业率如何影响工资",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "价格设定（PS）：加成 μ 决定企业愿意付的实际工资",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "WS–PS：自然失业率与均衡实际工资",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "匹配函数与 Beveridge 曲线（玩具模型）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国 Beveridge 轨迹，2020-01 至 2024-04",
+          "kind": "chart",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "失业 27 周以上者占失业者比重（美国）",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "失业持续时间的反馈（M7；hysteresis 为补充假说）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "七国年均失业率，1985–2025（选取年份）",
+          "kind": "chart",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国非农企业部门劳动份额指数（补充）",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 劳动力市场全景",
+        "2. 存量与流量：失业率怎么算、怎么稳",
+        "3. 真实数据：JOLTS 流量记账",
+        "4. 工资设定（WS）：为什么工资不出清",
+        "5. 价格设定（PS）：企业愿付多少实际工资",
+        "6. 自然失业率：WS 与 PS 的交点",
+        "7. 匹配、紧张度与 Beveridge 曲线",
+        "8. 失业持续时间与 hysteresis（补充）",
+        "9. 国际比较：美欧失业率并非一成不变",
+        "10. 补充：劳动份额与垄断买方视角",
+        "11. 关系总表、误解与模型边界",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 17419
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "劳动力市场全景：流量决定失业，WS–PS 决定中期失业率",
+          "kind": "diagram",
+          "clicked": 32,
+          "uniquePanels": 32,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "两态流量模型：u* = s/(s+f)",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "JOLTS 流量记账：2019-12 对比 2020-04",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "工资设定链（M1）：失业率如何影响工资",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "价格设定（PS）：加成 μ 决定企业愿意付的实际工资",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "WS–PS：自然失业率与均衡实际工资",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "匹配函数与 Beveridge 曲线（玩具模型）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国 Beveridge 轨迹，2020-01 至 2024-04",
+          "kind": "chart",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "失业 27 周以上者占失业者比重（美国）",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "失业持续时间的反馈（M7；hysteresis 为补充假说）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "七国年均失业率，1985–2025（选取年份）",
+          "kind": "chart",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国非农企业部门劳动份额指数（补充）",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 劳动力市场全景",
+        "2. 存量与流量：失业率怎么算、怎么稳",
+        "3. 真实数据：JOLTS 流量记账",
+        "4. 工资设定（WS）：为什么工资不出清",
+        "5. 价格设定（PS）：企业愿付多少实际工资",
+        "6. 自然失业率：WS 与 PS 的交点",
+        "7. 匹配、紧张度与 Beveridge 曲线",
+        "8. 失业持续时间与 hysteresis（补充）",
+        "9. 国际比较：美欧失业率并非一成不变",
+        "10. 补充：劳动份额与垄断买方视角",
+        "11. 关系总表、误解与模型边界",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 17419
+    }
+  }
+}

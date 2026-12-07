@@ -1,0 +1,258 @@
+{
+  "id": "04.2",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=04.2#/04.2",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 27,
+          "uniquePanels": 27,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "积木一：人均生产函数 f(k) 与边际产出递减",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "索洛图：s·f(k) 与 δk",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "比较静态图：s、δ、α 如何传到稳态",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "稳态消费随储蓄率的倒 U 形",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "动态无效率：把储蓄率从 0.7 降到 0.5",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "储蓄率上升：消费先降后升，长期增长率不变",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "资本被毁后的恢复机制（含两个方向）",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "资本被毁：k 与 y 相对稳态的恢复",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：德国、日本、美国的资本产出比 K/Y（1950–2023）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：总量实际 GDP 指数（1950=100）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：人均 GDP 相对美国（%）——条件收敛的粗略图示",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "条件收敛的逻辑（示意，不是数据）：各自趋向自己的稳态",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：一个会自己停下来的积累过程",
+        "2. 搭建模型：生产函数、积累方程、储蓄假设",
+        "3. 稳态：投资线与折旧线相交的地方",
+        "4. 比较静态：储蓄率与折旧率改变什么",
+        "5. 黄金律与动态无效率：多存一定更好吗",
+        "6. 转移动态：离稳态越远增长越快",
+        "7. 数据：资本产出比、追赶与条件收敛",
+        "8. 模型的边界：它预言长期人均增长为零",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 22951
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 27,
+          "uniquePanels": 27,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "积木一：人均生产函数 f(k) 与边际产出递减",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "索洛图：s·f(k) 与 δk",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "比较静态图：s、δ、α 如何传到稳态",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "稳态消费随储蓄率的倒 U 形",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "动态无效率：把储蓄率从 0.7 降到 0.5",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "储蓄率上升：消费先降后升，长期增长率不变",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "资本被毁后的恢复机制（含两个方向）",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "资本被毁：k 与 y 相对稳态的恢复",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：德国、日本、美国的资本产出比 K/Y（1950–2023）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：总量实际 GDP 指数（1950=100）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：人均 GDP 相对美国（%）——条件收敛的粗略图示",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "条件收敛的逻辑（示意，不是数据）：各自趋向自己的稳态",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：一个会自己停下来的积累过程",
+        "2. 搭建模型：生产函数、积累方程、储蓄假设",
+        "3. 稳态：投资线与折旧线相交的地方",
+        "4. 比较静态：储蓄率与折旧率改变什么",
+        "5. 黄金律与动态无效率：多存一定更好吗",
+        "6. 转移动态：离稳态越远增长越快",
+        "7. 数据：资本产出比、追赶与条件收敛",
+        "8. 模型的边界：它预言长期人均增长为零",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 22951
+    }
+  }
+}

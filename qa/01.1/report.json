@@ -1,0 +1,340 @@
+{
+  "id": "01.1",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=01.1#/01.1",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课地图：从「一个面包」到「S − I = CA」",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "生产边界：什么连到 GDP，什么不连",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "一个面包的价值：生产法 = 支出法 = 收入法（示意 W1）",
+          "kind": "diagram",
+          "clicked": 44,
+          "uniquePanels": 34,
+          "controls": 5,
+          "layers": 3
+        },
+        {
+          "name": "实证：美国 2024 年 GDP、GNP、GDI（十亿美元）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "实证：美国 2024 年 GDP 的支出构成（十亿美元）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "实证：存货变动是最波动的分项之一（美国，选取季度）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "居民口径：外资工厂的产出，谁的 GDP、谁的 GNP？（示意）",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "住户账户：从初次收入到净借出（示意 W2）",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "另外四个部门的账户：企业、政府、金融企业、国外（示意 W2）",
+          "kind": "diagram",
+          "clicked": 71,
+          "uniquePanels": 71,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "M2：一笔收入的旅程，从 GDP 到 S − I（示意 W2）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "五部门循环流：实物与要素、支出、金融资金、债权与负债、政府与国外（示意 W2 数字）",
+          "kind": "diagram",
+          "clicked": 75,
+          "uniquePanels": 66,
+          "controls": 0,
+          "layers": 5
+        },
+        {
+          "name": "企业怎样为投资 140 融资（示意拆分，与 W2 一致）",
+          "kind": "diagram",
+          "clicked": 17,
+          "uniquePanels": 17,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "直接融资 vs 间接融资，一级 vs 二级市场（示意）",
+          "kind": "diagram",
+          "clicked": 26,
+          "uniquePanels": 26,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "部门余额：净借出之和为零，S − I = CA（示意 W2）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "M4：政府赤字扩大 20，谁来融资、之后会发生什么？（恒等式 vs 行为分叉）",
+          "kind": "diagram",
+          "clicked": 22,
+          "uniquePanels": 22,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "R11 / R12：储蓄与投资的两条路与一个反馈",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "实证：美国 2022–2024 年私人、政府净借贷与经常账户（十亿美元）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "12 个误解各犯了哪一类错？",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 全景：一张图装下整门课",
+        "2. 什么算 GDP：当期、新生产、最终",
+        "3. 三条路径算同一个 GDP",
+        "4. 地域 vs 居民：GDP → GNI → 国民储蓄",
+        "5. 五个部门：收入、用途、储蓄、投资与净借出",
+        "6. 循环流：实物、收入与金融流放在同一张图",
+        "7. 部门余额与 S − I = CA：恒等式 ≠ 因果",
+        "8. 真实数据：美国 2022–2024 的部门净借贷",
+        "9. 误区、边界与这套框架不能回答的问题",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 28527
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课地图：从「一个面包」到「S − I = CA」",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "生产边界：什么连到 GDP，什么不连",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "一个面包的价值：生产法 = 支出法 = 收入法（示意 W1）",
+          "kind": "diagram",
+          "clicked": 44,
+          "uniquePanels": 34,
+          "controls": 5,
+          "layers": 3
+        },
+        {
+          "name": "实证：美国 2024 年 GDP、GNP、GDI（十亿美元）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "实证：美国 2024 年 GDP 的支出构成（十亿美元）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "实证：存货变动是最波动的分项之一（美国，选取季度）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "居民口径：外资工厂的产出，谁的 GDP、谁的 GNP？（示意）",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "住户账户：从初次收入到净借出（示意 W2）",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "另外四个部门的账户：企业、政府、金融企业、国外（示意 W2）",
+          "kind": "diagram",
+          "clicked": 71,
+          "uniquePanels": 71,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "M2：一笔收入的旅程，从 GDP 到 S − I（示意 W2）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "五部门循环流：实物与要素、支出、金融资金、债权与负债、政府与国外（示意 W2 数字）",
+          "kind": "diagram",
+          "clicked": 75,
+          "uniquePanels": 66,
+          "controls": 0,
+          "layers": 5
+        },
+        {
+          "name": "企业怎样为投资 140 融资（示意拆分，与 W2 一致）",
+          "kind": "diagram",
+          "clicked": 17,
+          "uniquePanels": 17,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "直接融资 vs 间接融资，一级 vs 二级市场（示意）",
+          "kind": "diagram",
+          "clicked": 26,
+          "uniquePanels": 26,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "部门余额：净借出之和为零，S − I = CA（示意 W2）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "M4：政府赤字扩大 20，谁来融资、之后会发生什么？（恒等式 vs 行为分叉）",
+          "kind": "diagram",
+          "clicked": 22,
+          "uniquePanels": 22,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "R11 / R12：储蓄与投资的两条路与一个反馈",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "实证：美国 2022–2024 年私人、政府净借贷与经常账户（十亿美元）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "12 个误解各犯了哪一类错？",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 全景：一张图装下整门课",
+        "2. 什么算 GDP：当期、新生产、最终",
+        "3. 三条路径算同一个 GDP",
+        "4. 地域 vs 居民：GDP → GNI → 国民储蓄",
+        "5. 五个部门：收入、用途、储蓄、投资与净借出",
+        "6. 循环流：实物、收入与金融流放在同一张图",
+        "7. 部门余额与 S − I = CA：恒等式 ≠ 因果",
+        "8. 真实数据：美国 2022–2024 的部门净借贷",
+        "9. 误区、边界与这套框架不能回答的问题",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 28527
+    }
+  }
+}

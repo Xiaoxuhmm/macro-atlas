@@ -1,0 +1,240 @@
+{
+  "id": "01.3",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=01.3#/01.3",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 20,
+          "uniquePanels": 20,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "名义增长 = 实际增长 × 价格变动（E2、E4）",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "指数公式工作台（示意数据）",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "2021–2023 年美国五种通胀读数",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "劳动力存量分类图与 U-3…U-6（示意数据，百万人）",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "产出—失业—缺口因果链（M4、M5）",
+          "kind": "diagram",
+          "clicked": 20,
+          "uniquePanels": 20,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "缺口与失业率：2020Q4–2023Q4（实际数据）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "Okun 缺口版 vs 实际：2022 年方向相反",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "Okun 差分版工作台（6.D，示意系数）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "GDP 计入什么、不计入什么",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "人均 GDP 增长 = 总量增长 − 人口增长（E9，示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "PPP 换算：同一篮子的价格比（两个虚构国家，示意）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 2,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 总览：一个国家的“体温计”如何读",
+        "2. 名义、实际与平减指数：把增长拆成“数量 + 价格”",
+        "3. 价格指数怎么造：Laspeyres、Paasche 与 Fisher",
+        "4. 通胀：CPI、PCE 与平减指数是三个不同的问题",
+        "5. 失业与劳动力：谁算“失业”，U-3 为什么会骗人",
+        "6. 潜在产出、产出缺口与 Okun 定律",
+        "7. 人均、PPP 与 GDP 不衡量什么",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 21884
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 20,
+          "uniquePanels": 20,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "名义增长 = 实际增长 × 价格变动（E2、E4）",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "指数公式工作台（示意数据）",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "2021–2023 年美国五种通胀读数",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "劳动力存量分类图与 U-3…U-6（示意数据，百万人）",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "产出—失业—缺口因果链（M4、M5）",
+          "kind": "diagram",
+          "clicked": 20,
+          "uniquePanels": 20,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "缺口与失业率：2020Q4–2023Q4（实际数据）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "Okun 缺口版 vs 实际：2022 年方向相反",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "Okun 差分版工作台（6.D，示意系数）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "GDP 计入什么、不计入什么",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "人均 GDP 增长 = 总量增长 − 人口增长（E9，示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "PPP 换算：同一篮子的价格比（两个虚构国家，示意）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 2,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 总览：一个国家的“体温计”如何读",
+        "2. 名义、实际与平减指数：把增长拆成“数量 + 价格”",
+        "3. 价格指数怎么造：Laspeyres、Paasche 与 Fisher",
+        "4. 通胀：CPI、PCE 与平减指数是三个不同的问题",
+        "5. 失业与劳动力：谁算“失业”，U-3 为什么会骗人",
+        "6. 潜在产出、产出缺口与 Okun 定律",
+        "7. 人均、PPP 与 GDP 不衡量什么",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 21884
+    }
+  }
+}

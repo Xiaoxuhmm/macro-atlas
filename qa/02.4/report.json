@@ -1,0 +1,274 @@
+{
+  "id": "02.4",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=02.4#/02.4",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统全景",
+          "kind": "diagram",
+          "clicked": 46,
+          "uniquePanels": 31,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "信用利差里装着什么",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "同一个 i，不同的 x：借款利率离政策利率有多远",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "(i, Y) 平面：x 上升使 IS 曲线左移",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "数值例 A：支出构成如何随 i、x 变化",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "央行能不能抵消 x 的上升",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "金融加速器回路（教学模型）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "一轮一轮看 x 怎样累积",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "目标杠杆回路（数值例 B，A=100，E=8）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "需要买卖的资产量随资产回报怎样变化",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "央行与 i、x 的双向关系",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 22,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "案例 1：2007–2009，政策利率与利差反向",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 2：2020 年 3 月，一次短暂的 x 冲击",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 3（对照）：2022 年加息，i 大涨而 x 不大涨",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 全景：借款人面对 i + x，而 x 自己也会随经济周期变化",
+        "2. x 是什么：借款利率里的风险楔子，以及怎样读信用利差",
+        "3. 扩展 IS：i 与 x 对产出对称，对政策不对称",
+        "4. 金融加速器：净值下降使 x 上升，x 上升又压低净值",
+        "5. 顺周期杠杆：同一条目标杠杆规则，上涨期买、下跌期卖",
+        "6. 货币政策同时作用于 i 与 x，但控制力不同",
+        "7. 三段真实数据：x 压过 i，一次短暂冲击，以及一次对照",
+        "8. 误解、反例与模型解释不了的东西",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 17737
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统全景",
+          "kind": "diagram",
+          "clicked": 46,
+          "uniquePanels": 31,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "信用利差里装着什么",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "同一个 i，不同的 x：借款利率离政策利率有多远",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "(i, Y) 平面：x 上升使 IS 曲线左移",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "数值例 A：支出构成如何随 i、x 变化",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "央行能不能抵消 x 的上升",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "金融加速器回路（教学模型）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "一轮一轮看 x 怎样累积",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "目标杠杆回路（数值例 B，A=100，E=8）",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "需要买卖的资产量随资产回报怎样变化",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "央行与 i、x 的双向关系",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 22,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "案例 1：2007–2009，政策利率与利差反向",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 2：2020 年 3 月，一次短暂的 x 冲击",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 3（对照）：2022 年加息，i 大涨而 x 不大涨",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 全景：借款人面对 i + x，而 x 自己也会随经济周期变化",
+        "2. x 是什么：借款利率里的风险楔子，以及怎样读信用利差",
+        "3. 扩展 IS：i 与 x 对产出对称，对政策不对称",
+        "4. 金融加速器：净值下降使 x 上升，x 上升又压低净值",
+        "5. 顺周期杠杆：同一条目标杠杆规则，上涨期买、下跌期卖",
+        "6. 货币政策同时作用于 i 与 x，但控制力不同",
+        "7. 三段真实数据：x 压过 i，一次短暂冲击，以及一次对照",
+        "8. 误解、反例与模型解释不了的东西",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 17737
+    }
+  }
+}

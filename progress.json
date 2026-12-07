@@ -1,128 +1,118 @@
 {
-  "lessons": {
-    "01.1": {
-      "status": "revision_implemented_pending_qa",
-      "commit": "1e97d863b1619082d95e28bf1f0d647e9f5e5b59",
-      "rendererCommit": "8af5435d052d60cce44f53572b40cd0140151ef6",
-      "limitations": [
-        "Revised renderer passed JavaScript compilation via new Function. Browser rendering and deployment not verified.",
-        "Container has Chromium but GitHub DNS access failed; need local exact repository snapshot or accessible deployed browser.",
-        "Six transaction layers with pairwise arrows, not yet an integrated whole-economy overview; full manuscript-to-renderer fidelity and expanded quiz pending.",
-        "Content self-review completed for core; full textbook and detailed accounting standards review pending."
-      ],
-      "visualQA": "blocked_remote_fetch; actual revised browser rendering not verified",
-      "knowledgeDesign": {
-        "path": "docs/lessons/01.1-knowledge.md",
-        "commit": "57f4bb01ed5531609249fe039593360645479bdf",
-        "status": "core_self_review_pass_detail_verification_pending",
-        "empiricalData": "BEA 2020-05-29 release verified; five monthly observations of DPI/PCE growth and April saving rate",
-        "remaining": [
-          "Verify detailed pension/FISIM and national accounts provisions; full textbook unavailable",
-          "Close formal content gate, then presentation mapping and implementation"
-        ],
-        "reviewRounds": 4
-      },
-      "presentationQA": "implemented_syntax_pass_visual_pending"
-    },
-    "01.2": {
-      "status": "scaffold"
-    },
-    "01.3": {
-      "status": "scaffold"
-    },
-    "02.1": {
-      "status": "scaffold"
-    },
-    "02.2": {
-      "status": "scaffold"
-    },
-    "02.3": {
-      "status": "scaffold"
-    },
-    "02.4": {
-      "status": "scaffold"
-    },
-    "02.5": {
-      "status": "scaffold"
-    },
-    "03.1": {
-      "status": "scaffold"
-    },
-    "03.2": {
-      "status": "scaffold"
-    },
-    "03.3": {
-      "status": "scaffold"
-    },
-    "03.4": {
-      "status": "scaffold"
-    },
-    "04.1": {
-      "status": "scaffold"
-    },
-    "04.2": {
-      "status": "scaffold"
-    },
-    "04.3": {
-      "status": "scaffold"
-    },
-    "04.4": {
-      "status": "scaffold"
-    },
-    "05.1": {
-      "status": "scaffold"
-    },
-    "05.2": {
-      "status": "scaffold"
-    },
-    "05.3": {
-      "status": "scaffold"
-    },
-    "05.4": {
-      "status": "scaffold"
-    },
-    "06.1": {
-      "status": "scaffold"
-    },
-    "06.2": {
-      "status": "scaffold"
-    },
-    "06.3": {
-      "status": "scaffold"
-    },
-    "06.4": {
-      "status": "scaffold"
-    },
-    "06.5": {
-      "status": "scaffold"
-    },
-    "07.1": {
-      "status": "scaffold"
-    },
-    "07.2": {
-      "status": "scaffold"
-    },
-    "07.3": {
-      "status": "scaffold"
-    },
-    "08.1": {
-      "status": "scaffold"
-    },
-    "08.2": {
-      "status": "scaffold"
-    },
-    "08.3": {
-      "status": "scaffold"
-    },
-    "08.4": {
-      "status": "scaffold"
-    }
+ "note": "fresh start; legacy/ holds the discarded scaffold. A lesson is 'reviewed' only when BOTH docs/lessons/<id>-review-accuracy*.md and -review-completeness*.md (latest round) say PASS.",
+ "lessons": {
+  "01.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/01.3-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/01.3-review-completeness-r2.md",
+   "open_minor": "see r2 reviews; polish pending"
   },
-  "next": "01.1",
-  "checks": {
-    "lessonCount": 32,
-    "edges": 8,
-    "quiz": 5,
-    "issues": []
+  "01.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "r2 FAIL (central bank in deficit fork; deposits-before-lending framing) → reworked → independent re-check CONDITIONAL PASS (one wording, fixed by maintainer exactly as specified; docs/lessons/01.1-review-accuracy-r2.md '复核（修正后）')",
+   "completeness": "PASS (r2) docs/lessons/01.1-review-completeness-r2.md",
+   "open_minor": "FIRM_FUND node F says '所有资金先汇到企业'; Q14 option C longer than others; Q14/Q15 'why' slightly unqualified; central bank only a thin node; view 5 crowded; 10+ r2 MINORs in review files"
+  },
+  "01.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/01.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/01.2-review-completeness-r2.md",
+   "open_minor": "polish pending: r2 MINOR 1–9"
+  },
+  "02.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/02.1-review-accuracy-r2.md",
+   "completeness": "r2 FAIL on one hard-coded note → fixed → independent re-check PASS (appended to docs/lessons/02.1-review-completeness-r2.md)",
+   "open_minor": "r2 MINOR lists: glossary vs section 6 wording on paradox of saving; unsupported '1–2期' horizon; 'investment most unstable' overgeneralised; NBER band drawn from quarter starts"
+  },
+  "02.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "r2 FAIL on one sentence → fixed → independent re-check confirmed the data; wording then corrected exactly as the re-checker specified (maintainer edit, not re-reviewed beyond that) docs/lessons/02.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/02.2-review-completeness-r2.md",
+   "open_minor": "M1–M8 in r2 reviews"
+  },
+  "02.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/02.3-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/02.3-review-completeness-r2.md",
+   "open_minor": "polish pending: accuracy r2 MINOR 1–6"
+  },
+  "02.4": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/02.4-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/02.4-review-completeness-r2.md",
+   "open_minor": "edge e5 legend uses 'causal' style for a measurement correspondence; small label collisions at degenerate IS-chart settings; see r2 reviews"
+  },
+  "02.5": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "r2 FAIL (invented Fed History quote; Maiden Lane date) → reworked → independent re-check PASS (docs/lessons/02.5-review-accuracy-r2.md '复核（修正后）')",
+   "completeness": "PASS (r2) docs/lessons/02.5-review-completeness-r2.md",
+   "open_minor": "RPF asset share not cited; SEC order effective date unverified; FCIC page unopenable; pre-crisis LIBOR–OIS level not cited; engine always draws arrowheads"
+  },
+  "03.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/03.1-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/03.1-review-completeness-r2.md",
+   "open_minor": "hires-rate definition omits transfers; WS–PS label/line crossings at large z, μ; u≠u_n gap not drawn; see r2 reviews"
+  },
+  "03.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/03.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/03.2-review-completeness-r2.md",
+   "open_minor": "Friedman PDF is a scanned image (header not machine-checked); fig-03 label placer ~4–7% imperfect at random extremes; no long-run vertical line in fig-04; 1975 u printed 8.47 vs exact 8.475"
+  },
+  "03.3": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/03.3-review-accuracy-r3.md",
+   "completeness": "PASS (r2) docs/lessons/03.3-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "03.4": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/03.4-review-accuracy-r3.md",
+   "completeness": "PASS (r2) docs/lessons/03.4-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/04.1-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/04.1-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.2": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/04.2-review-accuracy-r3.md",
+   "completeness": "PASS (r2) docs/lessons/04.2-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/04.3-review-accuracy-r2.md",
+   "completeness": "PASS (r3) docs/lessons/04.3-review-completeness-r3.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.4": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/04.4-review-accuracy-r3.md",
+   "completeness": "PASS (r1; text/axis fixes re-checked in accuracy r3) docs/lessons/04.4-review-completeness.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
   }
+ },
+ "glossary": "glossary.js merged from docs/glossary-parts/*; entry accuracy reviewed in docs/glossary-parts/review.md (institution/journal/crisis-facility names partly checked from standard definitions, not individually fetched)"
 }

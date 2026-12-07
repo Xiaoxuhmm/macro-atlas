@@ -1,0 +1,260 @@
+{
+  "id": "04.3",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=04.3#/04.3",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（三个视图）",
+          "kind": "diagram",
+          "clicked": 51,
+          "uniquePanels": 51,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "A 上升使“每工人产出”曲线整体上移",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "有技术进步的索洛图",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "g_A 上升后，人均产出增速的路径（起点为旧稳态）",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "水平与增长：g_A 变化时 ỹ* 与 Y/N 路径的对比",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "增长核算计算器",
+          "kind": "diagram",
+          "clicked": 17,
+          "uniquePanels": 17,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "份额度量误差对残差的影响（E15）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "规模报酬偏差（E14）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "稳态下人均产出增速的两种来源",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "美国私营非农商业部门 MFP 指数（对数刻度）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国“计入 GDP 的研发”占 GDP 的比重（背景）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "半内生模型的长期 g_A",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "TFP 的度量链",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：技术如何进入生产、资本与度量",
+        "2. 技术进入生产函数：有效劳动",
+        "3. 有技术进步的资本动态与稳态",
+        "4. 平衡增长：谁以什么速度增长",
+        "5. 增长核算：把产出增长拆成投入与残差",
+        "6. TFP 与 A：为什么 TFP 增速不等于技术增速",
+        "7. 证据：战后美国 TFP 的起伏（1948–2025）",
+        "8. 技术从哪来：思想、激励与制度",
+        "9. 度量局限：TFP 能说明什么、不能说明什么",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 25065
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（三个视图）",
+          "kind": "diagram",
+          "clicked": 51,
+          "uniquePanels": 51,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "A 上升使“每工人产出”曲线整体上移",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "有技术进步的索洛图",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "g_A 上升后，人均产出增速的路径（起点为旧稳态）",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "水平与增长：g_A 变化时 ỹ* 与 Y/N 路径的对比",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "增长核算计算器",
+          "kind": "diagram",
+          "clicked": 17,
+          "uniquePanels": 17,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "份额度量误差对残差的影响（E15）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "规模报酬偏差（E14）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "稳态下人均产出增速的两种来源",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "美国私营非农商业部门 MFP 指数（对数刻度）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国“计入 GDP 的研发”占 GDP 的比重（背景）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "半内生模型的长期 g_A",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "TFP 的度量链",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：技术如何进入生产、资本与度量",
+        "2. 技术进入生产函数：有效劳动",
+        "3. 有技术进步的资本动态与稳态",
+        "4. 平衡增长：谁以什么速度增长",
+        "5. 增长核算：把产出增长拆成投入与残差",
+        "6. TFP 与 A：为什么 TFP 增速不等于技术增速",
+        "7. 证据：战后美国 TFP 的起伏（1948–2025）",
+        "8. 技术从哪来：思想、激励与制度",
+        "9. 度量局限：TFP 能说明什么、不能说明什么",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 25065
+    }
+  }
+}

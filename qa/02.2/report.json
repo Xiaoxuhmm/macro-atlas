@@ -1,0 +1,226 @@
+{
+  "id": "02.2",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=02.2#/02.2",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 52,
+          "uniquePanels": 49,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "货币市场：MS = MD",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "一年期贴现债：P = 100/(1+i)",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "央行货币与公开市场操作 [示意]",
+          "kind": "diagram",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "准备金市场：陡峭段与平坦段 [示意]",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "案例 A：政策利率路径（目标区间上限、IORB）与 EFFR 月均",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B（上）：2008 年秋的准备金余额",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B（下）：同期的利率——EFFR、IOR 与联邦基金目标",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "Fisher 关系：近似与精确 [示意]",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "案例 A（续）：名义利率、通胀与事后实际利率",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "货币市场的下限：MD 在 i≈0 附近变平 [示意]",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 全课地图：货币、债券、央行与利率",
+        "2. 货币需求与货币市场均衡",
+        "3. 债券价格与利率；货币与债券市场的等价",
+        "4. 央行货币、准备金与公开市场操作",
+        "5. 超出教材：现代央行如何定利率",
+        "6. 名义利率与实际利率",
+        "7. 零利率下限与流动性陷阱",
+        "8. 总表：15 条关系、恒等式与误解",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 18642
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 52,
+          "uniquePanels": 49,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "货币市场：MS = MD",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "一年期贴现债：P = 100/(1+i)",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "央行货币与公开市场操作 [示意]",
+          "kind": "diagram",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "准备金市场：陡峭段与平坦段 [示意]",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "案例 A：政策利率路径（目标区间上限、IORB）与 EFFR 月均",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B（上）：2008 年秋的准备金余额",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B（下）：同期的利率——EFFR、IOR 与联邦基金目标",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "Fisher 关系：近似与精确 [示意]",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "案例 A（续）：名义利率、通胀与事后实际利率",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "货币市场的下限：MD 在 i≈0 附近变平 [示意]",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 全课地图：货币、债券、央行与利率",
+        "2. 货币需求与货币市场均衡",
+        "3. 债券价格与利率；货币与债券市场的等价",
+        "4. 央行货币、准备金与公开市场操作",
+        "5. 超出教材：现代央行如何定利率",
+        "6. 名义利率与实际利率",
+        "7. 零利率下限与流动性陷阱",
+        "8. 总表：15 条关系、恒等式与误解",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 18642
+    }
+  }
+}

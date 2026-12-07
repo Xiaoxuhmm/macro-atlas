@@ -1,0 +1,210 @@
+{
+  "id": "01.2",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=01.2#/01.2",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课的整体结构",
+          "kind": "diagram",
+          "clicked": 39,
+          "uniquePanels": 37,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "家庭净值的\"浴缸\"（示意数字）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "2025 年家庭及非营利机构净值变动的来源（十亿美元）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "政府发债与\"资产-负债\"对称（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "杠杆放大器",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "杠杆倍数与净值变动",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "债务、赤字与债务/GDP",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "一年后的债务/GDP 取决于什么",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "真实案例二：美国联邦债务 vs 赤字，FY2025（十亿美元）",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "净值为正，现金不够",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 5,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 全景：水位与水流",
+        "2. 存量-流量对账：净值为什么会变",
+        "3. 真实案例一：美国家庭净值 2025 年的对账",
+        "4. 资产负债表：你的资产是我的负债",
+        "5. 杠杆：同一次价格变动，净值被放大几倍",
+        "6. 债务与赤字：存量不等于流量",
+        "7. 流动性与偿付能力：净值为正，还是付不出钱",
+        "8. 关系总表、边界与误区",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 15871
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课的整体结构",
+          "kind": "diagram",
+          "clicked": 39,
+          "uniquePanels": 37,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "家庭净值的\"浴缸\"（示意数字）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "2025 年家庭及非营利机构净值变动的来源（十亿美元）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "政府发债与\"资产-负债\"对称（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "杠杆放大器",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "杠杆倍数与净值变动",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "债务、赤字与债务/GDP",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "一年后的债务/GDP 取决于什么",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "真实案例二：美国联邦债务 vs 赤字，FY2025（十亿美元）",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "净值为正，现金不够",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 5,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 全景：水位与水流",
+        "2. 存量-流量对账：净值为什么会变",
+        "3. 真实案例一：美国家庭净值 2025 年的对账",
+        "4. 资产负债表：你的资产是我的负债",
+        "5. 杠杆：同一次价格变动，净值被放大几倍",
+        "6. 债务与赤字：存量不等于流量",
+        "7. 流动性与偿付能力：净值为正，还是付不出钱",
+        "8. 关系总表、边界与误区",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 15871
+    }
+  }
+}

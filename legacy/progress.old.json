@@ -1,0 +1,128 @@
+{
+  "lessons": {
+    "01.1": {
+      "status": "revision_implemented_pending_qa",
+      "commit": "1e97d863b1619082d95e28bf1f0d647e9f5e5b59",
+      "rendererCommit": "8af5435d052d60cce44f53572b40cd0140151ef6",
+      "limitations": [
+        "Revised renderer passed JavaScript compilation via new Function. Browser rendering and deployment not verified.",
+        "Container has Chromium but GitHub DNS access failed; need local exact repository snapshot or accessible deployed browser.",
+        "Six transaction layers with pairwise arrows, not yet an integrated whole-economy overview; full manuscript-to-renderer fidelity and expanded quiz pending.",
+        "Content self-review completed for core; full textbook and detailed accounting standards review pending."
+      ],
+      "visualQA": "blocked_remote_fetch; actual revised browser rendering not verified",
+      "knowledgeDesign": {
+        "path": "docs/lessons/01.1-knowledge.md",
+        "commit": "57f4bb01ed5531609249fe039593360645479bdf",
+        "status": "core_self_review_pass_detail_verification_pending",
+        "empiricalData": "BEA 2020-05-29 release verified; five monthly observations of DPI/PCE growth and April saving rate",
+        "remaining": [
+          "Verify detailed pension/FISIM and national accounts provisions; full textbook unavailable",
+          "Close formal content gate, then presentation mapping and implementation"
+        ],
+        "reviewRounds": 4
+      },
+      "presentationQA": "implemented_syntax_pass_visual_pending"
+    },
+    "01.2": {
+      "status": "scaffold"
+    },
+    "01.3": {
+      "status": "scaffold"
+    },
+    "02.1": {
+      "status": "scaffold"
+    },
+    "02.2": {
+      "status": "scaffold"
+    },
+    "02.3": {
+      "status": "scaffold"
+    },
+    "02.4": {
+      "status": "scaffold"
+    },
+    "02.5": {
+      "status": "scaffold"
+    },
+    "03.1": {
+      "status": "scaffold"
+    },
+    "03.2": {
+      "status": "scaffold"
+    },
+    "03.3": {
+      "status": "scaffold"
+    },
+    "03.4": {
+      "status": "scaffold"
+    },
+    "04.1": {
+      "status": "scaffold"
+    },
+    "04.2": {
+      "status": "scaffold"
+    },
+    "04.3": {
+      "status": "scaffold"
+    },
+    "04.4": {
+      "status": "scaffold"
+    },
+    "05.1": {
+      "status": "scaffold"
+    },
+    "05.2": {
+      "status": "scaffold"
+    },
+    "05.3": {
+      "status": "scaffold"
+    },
+    "05.4": {
+      "status": "scaffold"
+    },
+    "06.1": {
+      "status": "scaffold"
+    },
+    "06.2": {
+      "status": "scaffold"
+    },
+    "06.3": {
+      "status": "scaffold"
+    },
+    "06.4": {
+      "status": "scaffold"
+    },
+    "06.5": {
+      "status": "scaffold"
+    },
+    "07.1": {
+      "status": "scaffold"
+    },
+    "07.2": {
+      "status": "scaffold"
+    },
+    "07.3": {
+      "status": "scaffold"
+    },
+    "08.1": {
+      "status": "scaffold"
+    },
+    "08.2": {
+      "status": "scaffold"
+    },
+    "08.3": {
+      "status": "scaffold"
+    },
+    "08.4": {
+      "status": "scaffold"
+    }
+  },
+  "next": "01.1",
+  "checks": {
+    "lessonCount": 32,
+    "edges": 8,
+    "quiz": 5,
+    "issues": []
+  }
+}

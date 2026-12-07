@@ -1,0 +1,182 @@
+{
+  "id": "03.4",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=03.4#/03.4",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "三块总览：MP → r → IS → y → PC → π → π^e",
+          "kind": "diagram",
+          "clicked": 79,
+          "uniquePanels": 37,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "IS–MP 平面：当期 y 与 r 由两条线的交点决定",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "稳定区域：回路增益与根 ρ 随 φ 的变化",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "误判 r_n 的稳态：通胀与名义利率",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "财政冲击如何分配：短期（r 不变）与中期（r=r_n）",
+          "kind": "diagram",
+          "clicked": 24,
+          "uniquePanels": 24,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "ZLB 螺旋：偏离 −r_n 的距离每期放大 1+κa",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "事后后顾实际利率 vs HLW 的 r*（美国，1978–2025，年度）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "产出缺口与通胀（美国，1978–2025，年度）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：三块如何拼成一个动态系统",
+        "2. IS 块：从 02.3 的 IS 到“缺口形式”与中性利率 r_n",
+        "3. MP 块：把 LM 换成央行规则（泰勒型）",
+        "4. PC 块：直接取自 03.2",
+        "5. 动态：冲击之后怎么走——时序、简化形式与稳定性",
+        "6. 中期均衡、货币中性与央行误判 r_n",
+        "7. 财政：赤字与赤字削减在短期与中期的不同",
+        "8. ZLB：为什么零下限使模型失稳",
+        "9. 真实数据：1978–1987 的 Volcker 紧缩与 2018–2025",
+        "10. 误区、反例与模型做不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 30776
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "三块总览：MP → r → IS → y → PC → π → π^e",
+          "kind": "diagram",
+          "clicked": 79,
+          "uniquePanels": 37,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "IS–MP 平面：当期 y 与 r 由两条线的交点决定",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "稳定区域：回路增益与根 ρ 随 φ 的变化",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "误判 r_n 的稳态：通胀与名义利率",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "财政冲击如何分配：短期（r 不变）与中期（r=r_n）",
+          "kind": "diagram",
+          "clicked": 24,
+          "uniquePanels": 24,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "ZLB 螺旋：偏离 −r_n 的距离每期放大 1+κa",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "事后后顾实际利率 vs HLW 的 r*（美国，1978–2025，年度）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "产出缺口与通胀（美国，1978–2025，年度）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：三块如何拼成一个动态系统",
+        "2. IS 块：从 02.3 的 IS 到“缺口形式”与中性利率 r_n",
+        "3. MP 块：把 LM 换成央行规则（泰勒型）",
+        "4. PC 块：直接取自 03.2",
+        "5. 动态：冲击之后怎么走——时序、简化形式与稳定性",
+        "6. 中期均衡、货币中性与央行误判 r_n",
+        "7. 财政：赤字与赤字削减在短期与中期的不同",
+        "8. ZLB：为什么零下限使模型失稳",
+        "9. 真实数据：1978–1987 的 Volcker 紧缩与 2018–2025",
+        "10. 误区、反例与模型做不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 30776
+    }
+  }
+}

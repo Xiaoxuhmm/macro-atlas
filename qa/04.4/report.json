@@ -1,0 +1,356 @@
+{
+  "id": "04.4",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=04.4#/04.4",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 27,
+          "uniquePanels": 27,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "索洛图：n 上升使交点左移",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "k 的反馈环：实际投资、盈亏平衡投资与资本深化",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "过渡路径：n 变动后，总产出增速与每工人产出增速",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "人均产出分解",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "老龄化的两个相反“人均”效应",
+          "kind": "diagram",
+          "clicked": 18,
+          "uniquePanels": 18,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "总抚养比 TDR（1960–2025，每 5 年）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "15–64 岁人口占比",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "总和生育率 TFR（孩子/妇女）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "CIVPART 与 25–54 岁、男、女参与率（年均）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "产出怎样分成劳动、资本与利润",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "劳动份额恒等式：工资与生产率“脱钩”",
+          "kind": "diagram",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "CES：资本深化时资本份额往哪个方向走",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "口径 1：BLS 劳动份额指数（2017=100，季度数据的年均）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "口径 2：BEA 雇员报酬/国民收入 与 PWT 劳动份额（%）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "从要素份额到家庭收入：概念桥（不是恒等式）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "最高 1% 的税收单位收入份额（Saez，%）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "Census 家庭基尼（FRED GINIALLRH）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "示意算例 D：劳动份额下降，家庭基尼变不变？",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 2,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：人口怎样进入增长，要素份额怎样通向家庭",
+        "2. 带人口增长的索洛模型：n 越高，每工人越“薄”",
+        "3. 每工人、每人与就业人口比：老龄化为什么有两个相反的效应",
+        "4. 人口转型与年龄结构：美国、日本、中国、尼日利亚",
+        "5. 美国劳动参与率：总体下降与“构成效应”",
+        "6. 要素价格与要素份额：工资、资本租金、利润怎样分掉产出",
+        "7. 美国劳动份额：几种口径，几种读数，以及修订",
+        "8. 要素份额不是家庭不平等：两个不同的“分配”",
+        "9. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 35780
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 27,
+          "uniquePanels": 27,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "索洛图：n 上升使交点左移",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "k 的反馈环：实际投资、盈亏平衡投资与资本深化",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "过渡路径：n 变动后，总产出增速与每工人产出增速",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "人均产出分解",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "老龄化的两个相反“人均”效应",
+          "kind": "diagram",
+          "clicked": 18,
+          "uniquePanels": 18,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "总抚养比 TDR（1960–2025，每 5 年）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "15–64 岁人口占比",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "总和生育率 TFR（孩子/妇女）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "CIVPART 与 25–54 岁、男、女参与率（年均）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "产出怎样分成劳动、资本与利润",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "劳动份额恒等式：工资与生产率“脱钩”",
+          "kind": "diagram",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "CES：资本深化时资本份额往哪个方向走",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "口径 1：BLS 劳动份额指数（2017=100，季度数据的年均）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "口径 2：BEA 雇员报酬/国民收入 与 PWT 劳动份额（%）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "从要素份额到家庭收入：概念桥（不是恒等式）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "最高 1% 的税收单位收入份额（Saez，%）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "Census 家庭基尼（FRED GINIALLRH）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "示意算例 D：劳动份额下降，家庭基尼变不变？",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 2,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：人口怎样进入增长，要素份额怎样通向家庭",
+        "2. 带人口增长的索洛模型：n 越高，每工人越“薄”",
+        "3. 每工人、每人与就业人口比：老龄化为什么有两个相反的效应",
+        "4. 人口转型与年龄结构：美国、日本、中国、尼日利亚",
+        "5. 美国劳动参与率：总体下降与“构成效应”",
+        "6. 要素价格与要素份额：工资、资本租金、利润怎样分掉产出",
+        "7. 美国劳动份额：几种口径，几种读数，以及修订",
+        "8. 要素份额不是家庭不平等：两个不同的“分配”",
+        "9. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 35780
+    }
+  }
+}

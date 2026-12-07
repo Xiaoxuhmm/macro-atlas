@@ -1,0 +1,276 @@
+{
+  "id": "03.3",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=03.3#/03.3",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 30,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "三种预期规则读同一段通胀",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：2019–2026 季末月的预期与通胀",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "盈亏平衡的构成与 5y5y（拆分为示意）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：1982–86 年长期预期滞后于已实现通胀",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "油价倍增的数值传导（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "同一个缺口，三种处置（示意）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "螺旋回路与三个断点",
+          "kind": "diagram",
+          "clicked": 22,
+          "uniquePanels": 17,
+          "controls": 2,
+          "layers": 2
+        },
+        {
+          "name": "同一个缺口 g 的通胀路径",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "一次供给冲击，三种预期体制",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "神圣巧合（divine coincidence）：需求冲击 vs 供给冲击",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "(x, π−π̄) 平面：曲线、等损失椭圆与最优点",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "反通胀成本随预期体制缩放：牺牲比率 SR(θ)",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：两段供给冲击的并列比较",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：供给冲击、预期与央行的反馈系统",
+        "2. 预期怎样形成：后顾、锚定与前瞻",
+        "3. 怎样度量预期，以及“锚定”到底指什么",
+        "4. 供给冲击：油价为什么等价于加成率上升",
+        "5. 工资–价格螺旋：同一个缺口，三种预期体制，三种结局",
+        "6. 模拟器：预期体制 × 供给冲击",
+        "7. 央行的两难：神圣巧合为什么失效",
+        "8. 两次供给冲击：1973–83 与 2019–25 的美国",
+        "9. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 34206
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 30,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "三种预期规则读同一段通胀",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：2019–2026 季末月的预期与通胀",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "盈亏平衡的构成与 5y5y（拆分为示意）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：1982–86 年长期预期滞后于已实现通胀",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "油价倍增的数值传导（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "同一个缺口，三种处置（示意）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "螺旋回路与三个断点",
+          "kind": "diagram",
+          "clicked": 22,
+          "uniquePanels": 17,
+          "controls": 2,
+          "layers": 2
+        },
+        {
+          "name": "同一个缺口 g 的通胀路径",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "一次供给冲击，三种预期体制",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "神圣巧合（divine coincidence）：需求冲击 vs 供给冲击",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "(x, π−π̄) 平面：曲线、等损失椭圆与最优点",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "反通胀成本随预期体制缩放：牺牲比率 SR(θ)",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：两段供给冲击的并列比较",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：供给冲击、预期与央行的反馈系统",
+        "2. 预期怎样形成：后顾、锚定与前瞻",
+        "3. 怎样度量预期，以及“锚定”到底指什么",
+        "4. 供给冲击：油价为什么等价于加成率上升",
+        "5. 工资–价格螺旋：同一个缺口，三种预期体制，三种结局",
+        "6. 模拟器：预期体制 × 供给冲击",
+        "7. 央行的两难：神圣巧合为什么失效",
+        "8. 两次供给冲击：1973–83 与 2019–25 的美国",
+        "9. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 34206
+    }
+  }
+}

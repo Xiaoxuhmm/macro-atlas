@@ -1,0 +1,228 @@
+{
+  "id": "03.2",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=03.2#/03.2",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 25,
+          "uniquePanels": 25,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "从两个行为方程到曲线（三个视图）",
+          "kind": "diagram",
+          "clicked": 32,
+          "uniquePanels": 32,
+          "controls": 5,
+          "layers": 3
+        },
+        {
+          "name": "短期菲利普斯曲线：点沿线移动，还是线在移动",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 7,
+          "layers": 0
+        },
+        {
+          "name": "短期曲线一层层上移（示意，θ=1）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：美国 1961–85 年的 (u, π)",
+          "kind": "chart",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "反通胀路径模拟：可信度（θ）如何改变代价",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "真实案例：1979→1983 的反通胀（粗算）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "失业缺口、通胀意外与产出缺口",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：美国 2019–2024 年的 (u, π)",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "松紧度（V/U）与核心 PCE 同比：三个月份",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "名义工资下行刚性使曲线在负通胀处变平（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：两个行为方程如何长成一条曲线",
+        "2. 推导：工资设定 + 价格设定 → 菲利普斯曲线",
+        "3. 曲线的形状与移动：预期的三种形式",
+        "4. 1970s：“菜单”为什么失灵",
+        "5. 反通胀与牺牲比率",
+        "6. 奥肯定律：把失业缺口改写成产出缺口",
+        "7. 2019–2024：平坦曲线与 2021–23 的反弹",
+        "8. 通缩场景：为什么曲线在近零处可能变平",
+        "9. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 21282
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 25,
+          "uniquePanels": 25,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "从两个行为方程到曲线（三个视图）",
+          "kind": "diagram",
+          "clicked": 32,
+          "uniquePanels": 32,
+          "controls": 5,
+          "layers": 3
+        },
+        {
+          "name": "短期菲利普斯曲线：点沿线移动，还是线在移动",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 7,
+          "layers": 0
+        },
+        {
+          "name": "短期曲线一层层上移（示意，θ=1）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：美国 1961–85 年的 (u, π)",
+          "kind": "chart",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "反通胀路径模拟：可信度（θ）如何改变代价",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "真实案例：1979→1983 的反通胀（粗算）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "失业缺口、通胀意外与产出缺口",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "真实数据：美国 2019–2024 年的 (u, π)",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "松紧度（V/U）与核心 PCE 同比：三个月份",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "名义工资下行刚性使曲线在负通胀处变平（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：两个行为方程如何长成一条曲线",
+        "2. 推导：工资设定 + 价格设定 → 菲利普斯曲线",
+        "3. 曲线的形状与移动：预期的三种形式",
+        "4. 1970s：“菜单”为什么失灵",
+        "5. 反通胀与牺牲比率",
+        "6. 奥肯定律：把失业缺口改写成产出缺口",
+        "7. 2019–2024：平坦曲线与 2021–23 的反弹",
+        "8. 通缩场景：为什么曲线在近零处可能变平",
+        "9. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 21282
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "id": "02.5",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=02.5#/02.5",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "2007–2010 危机因果链（概览）",
+          "kind": "diagram",
+          "clicked": 68,
+          "uniquePanels": 58,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "资产负债表与损失放大",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "同样的资产下跌，不同杠杆下剩下多少权益",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "银行挤兑模拟（Diamond–Dybvig 直觉）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "挤兑的博弈结构：等待 vs 取款",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "资金与风险怎样流动：从房贷到货币基金",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "批发融资（回购）挤兑：haircut 取代了“取款”",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "资产负债表螺旋：价格 → 权益 → 杠杆约束 → 卖出 → 价格",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "螺旋收敛还是发散：每轮被迫卖出量",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "风险溢价上升与零下限：IS 左移，降息抵消不了",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "政策工具与它们作用的环节",
+          "kind": "diagram",
+          "clicked": 25,
+          "uniquePanels": 25,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "真实数据（FRED）：政策利率降到近零，风险溢价却飙升",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "真实数据（FRED）：失业率与实际 GDP 增速",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "主权—银行厄运循环",
+          "kind": "diagram",
+          "clicked": 42,
+          "uniquePanels": 23,
+          "controls": 2,
+          "layers": 3
+        },
+        {
+          "name": "隐含担保、道德风险与监管工具",
+          "kind": "diagram",
+          "clicked": 18,
+          "uniquePanels": 18,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "资本要求：增发权益还是缩减资产？",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "谁在支持、谁在质疑，批评的靶子是哪篇论文",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 全景：从房价到产出崩溃的因果链",
+        "2. 杠杆：为什么“小损失”能耗尽权益",
+        "3. 挤兑：自我实现的撤离，以及 2007–09 年的批发融资挤兑",
+        "4. 甩卖与资产负债表螺旋",
+        "5. 从金融到产出：信贷紧缩、风险溢价与为什么降息不够",
+        "6. 政策反应地图：每个工具切断链条的哪一环",
+        "7. 案例：2007–2010 美国金融危机的数据（含来源与局限）",
+        "8. 主权—银行厄运循环（简述，定性）",
+        "9. 道德风险与监管：资本要求、压力测试与自救",
+        "10. 危机之后：复苏一定更慢吗？（有争议）",
+        "11. 误解、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 26999
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "2007–2010 危机因果链（概览）",
+          "kind": "diagram",
+          "clicked": 68,
+          "uniquePanels": 58,
+          "controls": 0,
+          "layers": 4
+        },
+        {
+          "name": "资产负债表与损失放大",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "同样的资产下跌，不同杠杆下剩下多少权益",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "银行挤兑模拟（Diamond–Dybvig 直觉）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "挤兑的博弈结构：等待 vs 取款",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "资金与风险怎样流动：从房贷到货币基金",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "批发融资（回购）挤兑：haircut 取代了“取款”",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "资产负债表螺旋：价格 → 权益 → 杠杆约束 → 卖出 → 价格",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "螺旋收敛还是发散：每轮被迫卖出量",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "风险溢价上升与零下限：IS 左移，降息抵消不了",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "政策工具与它们作用的环节",
+          "kind": "diagram",
+          "clicked": 25,
+          "uniquePanels": 25,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "真实数据（FRED）：政策利率降到近零，风险溢价却飙升",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "真实数据（FRED）：失业率与实际 GDP 增速",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "主权—银行厄运循环",
+          "kind": "diagram",
+          "clicked": 42,
+          "uniquePanels": 23,
+          "controls": 2,
+          "layers": 3
+        },
+        {
+          "name": "隐含担保、道德风险与监管工具",
+          "kind": "diagram",
+          "clicked": 18,
+          "uniquePanels": 18,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "资本要求：增发权益还是缩减资产？",
+          "kind": "diagram",
+          "clicked": 10,
+          "uniquePanels": 10,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "谁在支持、谁在质疑，批评的靶子是哪篇论文",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 全景：从房价到产出崩溃的因果链",
+        "2. 杠杆：为什么“小损失”能耗尽权益",
+        "3. 挤兑：自我实现的撤离，以及 2007–09 年的批发融资挤兑",
+        "4. 甩卖与资产负债表螺旋",
+        "5. 从金融到产出：信贷紧缩、风险溢价与为什么降息不够",
+        "6. 政策反应地图：每个工具切断链条的哪一环",
+        "7. 案例：2007–2010 美国金融危机的数据（含来源与局限）",
+        "8. 主权—银行厄运循环（简述，定性）",
+        "9. 道德风险与监管：资本要求、压力测试与自救",
+        "10. 危机之后：复苏一定更慢吗？（有争议）",
+        "11. 误解、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 26999
+    }
+  }
+}

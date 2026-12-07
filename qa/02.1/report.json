@@ -1,0 +1,214 @@
+{
+  "id": "02.1",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=02.1#/02.1",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总图：需求决定产出，产出再决定需求",
+          "kind": "diagram",
+          "clicked": 22,
+          "uniquePanels": 22,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "消费函数 C = c0 + c1(Y−T)：截距、斜率与「平均」倾向",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国 2007Q4 以来需求各项的变化（名义，十亿美元，年率）",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "凯恩斯交叉：Z 线与 45° 线的交点就是均衡产出",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "逐轮调整：Y(t) = Z(t−1)，累计增量趋近 ΔG/(1−c1)",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "乘数环：支出 → 收入 → 消费，累计结果与三类漏出（终值）",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "三种财政政策的乘数随 c1 变化（定额税，闭经济）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "储蓄 = 投资：恒等式、均衡条件与节约悖论",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "比例税与进口：Z 线变平，乘数变小",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "Blanchard–Leigh：回归系数如何读成「隐含乘数」",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 一张图看懂：需求、产出与乘数闭环",
+        "2. 需求的构成与消费函数",
+        "3. 均衡产出：凯恩斯交叉与代数解",
+        "4. 乘数的两种叙述：逐轮故事与闭环",
+        "5. 财政政策：增加支出、减税与平衡预算",
+        "6. 储蓄 = 投资：恒等式、均衡条件与节约悖论",
+        "7. 扩展：比例税（自动稳定器）与进口漏出",
+        "8. 真实数据：乘数到底多大？",
+        "9. 假设清单、失效条件与模型解释不了的事",
+        "10. 关系与机制总表（R1–R15，M1–M6）",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 24304
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总图：需求决定产出，产出再决定需求",
+          "kind": "diagram",
+          "clicked": 22,
+          "uniquePanels": 22,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "消费函数 C = c0 + c1(Y−T)：截距、斜率与「平均」倾向",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国 2007Q4 以来需求各项的变化（名义，十亿美元，年率）",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "凯恩斯交叉：Z 线与 45° 线的交点就是均衡产出",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "逐轮调整：Y(t) = Z(t−1)，累计增量趋近 ΔG/(1−c1)",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "乘数环：支出 → 收入 → 消费，累计结果与三类漏出（终值）",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "三种财政政策的乘数随 c1 变化（定额税，闭经济）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "储蓄 = 投资：恒等式、均衡条件与节约悖论",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "比例税与进口：Z 线变平，乘数变小",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "Blanchard–Leigh：回归系数如何读成「隐含乘数」",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 一张图看懂：需求、产出与乘数闭环",
+        "2. 需求的构成与消费函数",
+        "3. 均衡产出：凯恩斯交叉与代数解",
+        "4. 乘数的两种叙述：逐轮故事与闭环",
+        "5. 财政政策：增加支出、减税与平衡预算",
+        "6. 储蓄 = 投资：恒等式、均衡条件与节约悖论",
+        "7. 扩展：比例税（自动稳定器）与进口漏出",
+        "8. 真实数据：乘数到底多大？",
+        "9. 假设清单、失效条件与模型解释不了的事",
+        "10. 关系与机制总表（R1–R15，M1–M6）",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 24304
+    }
+  }
+}
