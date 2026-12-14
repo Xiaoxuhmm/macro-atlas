@@ -44,9 +44,9 @@ a{color:var(--blue)}code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace
 .layers{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.layers button{font-size:13.5px;padding:4px 10px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--muted)}
 .legend .lg::before{content:"";display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:2px solid currentColor}
-.legend .lg.e-money::before,.legend .lg.e-real::before,.legend .lg.e-causal::before,.legend .lg.e-identity::before,.legend .lg.e-policy::before,.legend .lg.e-feedback::before{height:0;border-width:0 0 3px;border-radius:0;vertical-align:3px}
+.legend .lg.e-money::before,.legend .lg.e-real::before,.legend .lg.e-causal::before,.legend .lg.e-identity::before,.legend .lg.e-policy::before,.legend .lg.e-feedback::before,.legend .lg.e-measure::before{height:0;border-width:0 0 3px;border-radius:0;vertical-align:3px}
 .n-actor{color:var(--blue)}.n-market{color:var(--teal)}.n-var{color:#b8c6d6}.n-stock{color:var(--purple)}.n-policy{color:var(--amber)}.n-shock{color:var(--red)}.n-outcome{color:#8fd68f}
-.e-money{color:var(--blue)}.e-real{color:var(--teal)}.e-causal{color:var(--amber)}.e-identity{color:var(--gray)}.e-policy{color:var(--purple)}.e-feedback{color:var(--red)}
+.e-money{color:var(--blue)}.e-real{color:var(--teal)}.e-causal{color:var(--amber)}.e-identity{color:var(--gray)}.e-policy{color:var(--purple)}.e-feedback{color:var(--red)}.e-measure{color:var(--gray)}
 /* svg */
 .dgm text{fill:var(--text);font-family:inherit;pointer-events:none}
 .zone rect{fill:rgba(255,255,255,.025);stroke:#2d3b4e;stroke-dasharray:4 4}.zone .zlabel{fill:var(--muted)}
@@ -54,13 +54,13 @@ a{color:var(--blue)}code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace
 .node.k-actor{color:var(--blue)}.node.k-market{color:var(--teal)}.node.k-var{color:#b8c6d6}.node.k-stock{color:var(--purple)}.node.k-policy{color:var(--amber)}.node.k-shock{color:var(--red)}.node.k-outcome{color:#8fd68f}
 .node.sel rect{stroke-width:3.2;fill:#26384d}.node:hover rect{fill:#26384d}.node.tone-good rect{fill:#173a33}.node.tone-bad rect{fill:#40222a}.node.tone-warn rect{fill:#40351c}
 .edge{cursor:pointer}.edge .hit{fill:none;stroke:transparent;stroke-width:16}.edge .line{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round}.edge:hover .line{stroke-width:3}
-.edge.e-money{color:var(--blue)}.edge.e-real{color:var(--teal)}.edge.e-causal{color:var(--amber)}.edge.e-identity{color:var(--gray)}.edge.e-policy{color:var(--purple)}.edge.e-feedback{color:var(--red)}
-.ah{fill:#999}.ah-money{fill:var(--blue)}.ah-real{fill:var(--teal)}.ah-causal{fill:var(--amber)}.ah-identity{fill:var(--gray)}.ah-policy{fill:var(--purple)}.ah-feedback{fill:var(--red)}
+.edge.e-money{color:var(--blue)}.edge.e-real{color:var(--teal)}.edge.e-causal{color:var(--amber)}.edge.e-identity{color:var(--gray)}.edge.e-policy{color:var(--purple)}.edge.e-feedback{color:var(--red)}.edge.e-measure{color:var(--gray)}
+.ah{fill:#999}.ah-money{fill:var(--blue)}.ah-real{fill:var(--teal)}.ah-causal{fill:var(--amber)}.ah-identity{fill:var(--gray)}.ah-policy{fill:var(--purple)}.ah-feedback{fill:var(--red)}.ah-measure{fill:var(--gray)}
 .elabel rect{fill:#121923;fill-opacity:.92}.elabel text{fill:currentColor;font-weight:500}.edge.sel .line{stroke-width:3.6}
 .has-sel .node:not(.sel):not(.adj),.has-sel .edge:not(.sel):not(.adj){opacity:.28}.edge.off,.node.off{opacity:.15!important}
 .grid line{stroke:#263243}.grid .tick{fill:var(--muted)}.frame{fill:none;stroke:#3a4a60}.zero{stroke:#5b6e86}.axl{fill:var(--muted)}
 .chart .line{fill:none;stroke-width:2.6}.chart .hit{fill:none;stroke:transparent;stroke-width:16}.series{cursor:pointer}.series.sel .line{stroke-width:4.2}
-.ref{stroke:#6b7f97;stroke-dasharray:3 4}.reflabel{fill:var(--muted)}.band{fill:rgba(232,185,107,.10)}.slabel{font-weight:600}
+.ref{stroke:#6b7f97;stroke-dasharray:3 4}.reflabel{fill:var(--muted)}.band{fill:rgba(232,185,107,.10)}.band.strong{fill:rgba(232,185,107,.32);stroke:rgba(232,185,107,.85);stroke-width:1.2}.chart.halo .slabel,.chart.halo .mlabel{paint-order:stroke;stroke:#0f141b;stroke-width:4px;stroke-linejoin:round}.slabel{font-weight:600}
 .mark{cursor:pointer}.mark circle{fill:var(--amber);stroke:#0f141b;stroke-width:2}.mark.sel circle{stroke:#fff}.mlabel{fill:var(--text)}
 /* blocks */
 .eq{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--blue);border-radius:10px;padding:12px 16px;margin:16px 0}

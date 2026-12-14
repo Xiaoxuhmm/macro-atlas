@@ -1,0 +1,230 @@
+{
+  "id": "05.2",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=05.2#/05.2",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "资产定价的系统图",
+          "kind": "diagram",
+          "clicked": 46,
+          "uniquePanels": 46,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "价格随折现率变化：r−g 越小，曲线越陡",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "风险溢价由协方差决定",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "高估值的三种“解释”与识别问题",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "破裂概率越高，未破裂时涨得越快（纵轴为对数刻度）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "案例 A：1/CAPE 与 10 年期 TIPS 实际收益率（选取的 10 个月份）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B：CAPE 与其后 10 年年化实际收益（6 个选取月份，含高、低 CAPE 起点）",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "r↑ → 市值↓ → q↓ → I↓（示意：Π₁=7，K=100）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "预期涨幅进入分母：均衡房价对 π^e_h 的敏感度",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "股价 → 支出的三条渠道与反馈回路",
+          "kind": "diagram",
+          "clicked": 18,
+          "uniquePanels": 18,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "随机游走：预期路径与 ±1σ√k 带（模拟，示意）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 总览：一个价格，三个旋钮",
+        "2. 现值与戈登增长模型",
+        "3. 折现率拆成什么：r_f、ERP 与随机折现因子",
+        "4. 高估值意味着什么：Campbell–Shiller 恒等式",
+        "5. 理性泡沫：理论假设，不是已被证实的事实",
+        "6. 真实数据：1/CAPE 与 TIPS 收益率、CAPE 与其后的收益",
+        "7. 托宾 q：股价如何变成投资信号",
+        "8. 住房：用户成本与租金/价格",
+        "9. 股价怎样影响支出：三条渠道，证据强度不同",
+        "10. 有效市场与随机游走：不可预测的是新闻，不是价值",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 19642
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "资产定价的系统图",
+          "kind": "diagram",
+          "clicked": 46,
+          "uniquePanels": 46,
+          "controls": 0,
+          "layers": 3
+        },
+        {
+          "name": "价格随折现率变化：r−g 越小，曲线越陡",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "风险溢价由协方差决定",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "高估值的三种“解释”与识别问题",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "破裂概率越高，未破裂时涨得越快（纵轴为对数刻度）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "案例 A：1/CAPE 与 10 年期 TIPS 实际收益率（选取的 10 个月份）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B：CAPE 与其后 10 年年化实际收益（6 个选取月份，含高、低 CAPE 起点）",
+          "kind": "chart",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "r↑ → 市值↓ → q↓ → I↓（示意：Π₁=7，K=100）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "预期涨幅进入分母：均衡房价对 π^e_h 的敏感度",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "股价 → 支出的三条渠道与反馈回路",
+          "kind": "diagram",
+          "clicked": 18,
+          "uniquePanels": 18,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "随机游走：预期路径与 ±1σ√k 带（模拟，示意）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 总览：一个价格，三个旋钮",
+        "2. 现值与戈登增长模型",
+        "3. 折现率拆成什么：r_f、ERP 与随机折现因子",
+        "4. 高估值意味着什么：Campbell–Shiller 恒等式",
+        "5. 理性泡沫：理论假设，不是已被证实的事实",
+        "6. 真实数据：1/CAPE 与 TIPS 收益率、CAPE 与其后的收益",
+        "7. 托宾 q：股价如何变成投资信号",
+        "8. 住房：用户成本与租金/价格",
+        "9. 股价怎样影响支出：三条渠道，证据强度不同",
+        "10. 有效市场与随机游走：不可预测的是新闻，不是价值",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 19642
+    }
+  }
+}

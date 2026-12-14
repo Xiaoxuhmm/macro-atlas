@@ -35,6 +35,6 @@ window.ATLAS_CURRICULUM = [
   { id: "08.4", g: 7, title: "AI、产业政策与资本稀缺", en: "AI, industrial policy and capital scarcity" }
 ];
 // Lessons that passed BOTH reviews (accuracy + completeness/rendering). Maintainer-only.
-window.ATLAS_BUILT = ["01.2", "01.3", "01.1", "02.1", "02.3", "02.4", "02.5", "03.1", "02.2", "03.2", "04.1", "04.3", "03.3", "04.4", "04.2", "03.4"];
+window.ATLAS_BUILT = ["01.2", "01.3", "01.1", "02.1", "02.3", "02.4", "02.5", "03.1", "02.2", "03.2", "04.1", "04.3", "03.3", "04.4", "04.2", "03.4", "05.2", "05.4", "05.1", "05.3"];
 // Lessons whose page exists but is still in review/rework: shown as drafts with a banner.
 window.ATLAS_DRAFTS = [];

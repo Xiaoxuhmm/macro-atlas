@@ -1,0 +1,246 @@
+{
+  "id": "05.1",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=05.1#/05.1",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "收益率曲线系统总览图",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "价格—收益率曲线",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "持有 2 年期零息债一年的收益",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "向上、平坦、倒挂（示意曲线）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "真实收益率曲线快照：三个日期的美国国债曲线",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "设定预期短期利率路径与期限溢价，看曲线怎么变",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "Kim–Wright 10 年期限溢价（美国，1990–2026）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "三条渠道与反馈",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "一次政策利率变动对 yₙ 的传导",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国 10Y−3M 期限利差与衰退（1982–2026）",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "倒挂与衰退：共同原因，不是结构因果",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "BE 里装着什么",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 4,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 总览：一条曲线里装着什么",
+        "2. 债券价格与到期收益率：反向，且期限越长越敏感",
+        "3. 持有期收益与远期利率：同一组价格里藏着未来",
+        "4. 收益率曲线的三种形态",
+        "5. 预期假说：长期利率是短期利率路径的平均",
+        "6. 期限溢价：它是什么、从哪来、为什么看不见",
+        "7. 政策利率、前瞻指引与 QE 如何影响长期利率",
+        "8. 倒挂与衰退：真实数据怎么说",
+        "9. 名义、实际与盈亏平衡通胀",
+        "10. 易错点与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 21914
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "收益率曲线系统总览图",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "价格—收益率曲线",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "持有 2 年期零息债一年的收益",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "向上、平坦、倒挂（示意曲线）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "真实收益率曲线快照：三个日期的美国国债曲线",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "设定预期短期利率路径与期限溢价，看曲线怎么变",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "Kim–Wright 10 年期限溢价（美国，1990–2026）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "三条渠道与反馈",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "一次政策利率变动对 yₙ 的传导",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国 10Y−3M 期限利差与衰退（1982–2026）",
+          "kind": "chart",
+          "clicked": 6,
+          "uniquePanels": 6,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "倒挂与衰退：共同原因，不是结构因果",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "BE 里装着什么",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 4,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 总览：一条曲线里装着什么",
+        "2. 债券价格与到期收益率：反向，且期限越长越敏感",
+        "3. 持有期收益与远期利率：同一组价格里藏着未来",
+        "4. 收益率曲线的三种形态",
+        "5. 预期假说：长期利率是短期利率路径的平均",
+        "6. 期限溢价：它是什么、从哪来、为什么看不见",
+        "7. 政策利率、前瞻指引与 QE 如何影响长期利率",
+        "8. 倒挂与衰退：真实数据怎么说",
+        "9. 名义、实际与盈亏平衡通胀",
+        "10. 易错点与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 21914
+    }
+  }
+}

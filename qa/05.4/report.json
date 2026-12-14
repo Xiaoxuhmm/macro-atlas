@@ -1,0 +1,214 @@
+{
+  "id": "05.4",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=05.4#/05.4",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（两个视图）",
+          "kind": "diagram",
+          "clicked": 37,
+          "uniquePanels": 35,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "同一次降息：被预期持续几年，效果差几倍",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "旧估计 vs 新体制下的真实预期",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "预期到的比例 ω 如何分配货币扩张",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "8 季利率路径与前瞻指引的累计效应",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "两期例的交互：未来削减 vs 当期削减",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "损失曲线：承诺、偏离与相机抉择均衡",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "供给冲击后的通胀路径：锚越牢，回得越快",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "案例 A：2021 至 2022 年，2 年期收益率与联邦基金有效利率（FRED，日度，每 5 个交易日取一点）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B：1979–86，去通胀之后的长期利率与实际利率代理（FRED，月度）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：预期在哪里进入模型，政策又如何改变预期",
+        "2. 预期进入 IS：支出看的是未来一连串实际利率",
+        "3. 卢卡斯批判：预期规则会随政策体制改变",
+        "4. 预期到 vs 未预期到的货币政策，与政策无效性命题",
+        "5. 前瞻指引：承诺未来的利率路径",
+        "6. 预期的财政紧缩：何时可能扩张，何时不能",
+        "7. 时间不一致：为什么“宣布低通胀”不够",
+        "8. 预期锚与可信度，以及度量的陷阱",
+        "9. 两个真实案例：预期先于行动，预期不完全相信去通胀",
+        "10. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 22316
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（两个视图）",
+          "kind": "diagram",
+          "clicked": 37,
+          "uniquePanels": 35,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "同一次降息：被预期持续几年，效果差几倍",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "旧估计 vs 新体制下的真实预期",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "预期到的比例 ω 如何分配货币扩张",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "8 季利率路径与前瞻指引的累计效应",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "两期例的交互：未来削减 vs 当期削减",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "损失曲线：承诺、偏离与相机抉择均衡",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "供给冲击后的通胀路径：锚越牢，回得越快",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "案例 A：2021 至 2022 年，2 年期收益率与联邦基金有效利率（FRED，日度，每 5 个交易日取一点）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "案例 B：1979–86，去通胀之后的长期利率与实际利率代理（FRED，月度）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：预期在哪里进入模型，政策又如何改变预期",
+        "2. 预期进入 IS：支出看的是未来一连串实际利率",
+        "3. 卢卡斯批判：预期规则会随政策体制改变",
+        "4. 预期到 vs 未预期到的货币政策，与政策无效性命题",
+        "5. 前瞻指引：承诺未来的利率路径",
+        "6. 预期的财政紧缩：何时可能扩张，何时不能",
+        "7. 时间不一致：为什么“宣布低通胀”不够",
+        "8. 预期锚与可信度，以及度量的陷阱",
+        "9. 两个真实案例：预期先于行动，预期不完全相信去通胀",
+        "10. 误区、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 22316
+    }
+  }
+}

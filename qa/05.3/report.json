@@ -1,0 +1,320 @@
+{
+  "id": "05.3",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=05.3#/05.3",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（家庭 / 企业两个视图）",
+          "kind": "diagram",
+          "clicked": 48,
+          "uniquePanels": 48,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "两期预算线、无差异曲线与最优消费",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "生命周期的年龄剖面（示意）：收入、消费与财富",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "c1 对实际利率的反应：三种 σ",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "边际消费倾向随持续性 ρ 上升",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "同一项减税：家庭怎么判断持续性，乘数就怎么变",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "无约束最优、不借款上限与实际消费",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "均值不变的收入风险与期 1 储蓄",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "宣布 vs 到账：Δc 只对新信息有反应",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "减税的财富效应：未来加税多大才使 c1 不变？",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "期望资本存量 K* 随实际利率的变化",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "q 偏离稳态与投资率偏离",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "产出增速明显放缓时，总投资下降",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "美国个人储蓄率（PSAVERT，月度）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "2008–09 衰退：实际 PCE 与实际非住宅固定投资（2008Q2 = 100）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "2020 年：同样的指标（2019Q4 = 100）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：现值逻辑如何同时决定消费与投资",
+        "2. 两期预算约束与欧拉方程：消费取决于一生财富",
+        "3. 利率变化：替代效应与收入效应（含人力财富折现）",
+        "4. 暂时与持久收入：MPC 取决于冲击持续多久",
+        "5. 与 02.1 的关系：c1 是什么、乘数为什么依赖它",
+        "6. 流动性约束：想借借不到时，消费看现金",
+        "7. 预防性储蓄：同一均值，风险越大储蓄越多",
+        "8. Hall 随机游走：消费的变化不可预测",
+        "9. 李嘉图等价的最小推导：减税与一生财富",
+        "10. 使用者成本与期望资本存量：利率与税收如何改变目标 K*",
+        "11. 托宾 q 与调整成本：投资率取决于新增资本的影子价值",
+        "12. 加速器：净投资跟随产出的变化，而不是水平",
+        "13. 真实数据：储蓄率、衰退中的消费与投资、刺激支票",
+        "14. 误区、反例与模型解释不了的事",
+        "15. 关系总表（R1–R19）与因果链",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 31925
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（家庭 / 企业两个视图）",
+          "kind": "diagram",
+          "clicked": 48,
+          "uniquePanels": 48,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "两期预算线、无差异曲线与最优消费",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "生命周期的年龄剖面（示意）：收入、消费与财富",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "c1 对实际利率的反应：三种 σ",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "边际消费倾向随持续性 ρ 上升",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "同一项减税：家庭怎么判断持续性，乘数就怎么变",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "无约束最优、不借款上限与实际消费",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "均值不变的收入风险与期 1 储蓄",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "宣布 vs 到账：Δc 只对新信息有反应",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "减税的财富效应：未来加税多大才使 c1 不变？",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "期望资本存量 K* 随实际利率的变化",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "q 偏离稳态与投资率偏离",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "产出增速明显放缓时，总投资下降",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "美国个人储蓄率（PSAVERT，月度）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "2008–09 衰退：实际 PCE 与实际非住宅固定投资（2008Q2 = 100）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "2020 年：同样的指标（2019Q4 = 100）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：现值逻辑如何同时决定消费与投资",
+        "2. 两期预算约束与欧拉方程：消费取决于一生财富",
+        "3. 利率变化：替代效应与收入效应（含人力财富折现）",
+        "4. 暂时与持久收入：MPC 取决于冲击持续多久",
+        "5. 与 02.1 的关系：c1 是什么、乘数为什么依赖它",
+        "6. 流动性约束：想借借不到时，消费看现金",
+        "7. 预防性储蓄：同一均值，风险越大储蓄越多",
+        "8. Hall 随机游走：消费的变化不可预测",
+        "9. 李嘉图等价的最小推导：减税与一生财富",
+        "10. 使用者成本与期望资本存量：利率与税收如何改变目标 K*",
+        "11. 托宾 q 与调整成本：投资率取决于新增资本的影子价值",
+        "12. 加速器：净投资跟随产出的变化，而不是水平",
+        "13. 真实数据：储蓄率、衰退中的消费与投资、刺激支票",
+        "14. 误区、反例与模型解释不了的事",
+        "15. 关系总表（R1–R19）与因果链",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 31925
+    }
+  }
+}

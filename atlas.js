@@ -61,7 +61,7 @@
   }
 
   const NODE_KINDS = { actor: '主体/部门', market: '市场', var: '变量', stock: '存量', policy: '政策', shock: '冲击', outcome: '结果' };
-  const EDGE_KINDS = { money: '资金/付款', real: '实物/服务/要素', causal: '行为因果', identity: '核算恒等式', policy: '政策传导', feedback: '反馈' };
+  const EDGE_KINDS = { money: '资金/付款', real: '实物/服务/要素', causal: '行为因果', identity: '核算恒等式', policy: '政策传导', feedback: '反馈', measure: '度量/观测（非因果）' };
 
   /* ---------- info panel ---------- */
   const FIELDS = [['what', '是什么'], ['how', '怎么运作'], ['formula', '公式'], ['sign', '方向/符号'], ['horizon', '时间尺度'],
@@ -218,7 +218,7 @@
       lp = [lp[0] + (e.dx || 0), lp[1] + (e.dy || 0)];
       s('path', { d, class: 'hit' }, g);
       const path = s('path', { d, class: 'line', 'marker-end': `url(#${id}-ah-${kind})` }, g);
-      if (kind === 'identity') path.setAttribute('stroke-dasharray', '6 4');
+      if (kind === 'identity' || kind === 'measure') path.setAttribute('stroke-dasharray', '6 4');
       const lg = s('g', { class: 'elabel' }, g);
       const lsz = FS - 2, lw = textW(e.label || '', lsz) + 10;
       const bg = s('rect', { x: lp[0] - lw / 2, y: lp[1] - lsz * 0.75, width: lw, height: lsz * 1.5, rx: 4 }, lg);
@@ -309,6 +309,7 @@
     const W = spec.w || 720, H = spec.h || 420, M = { l: 62, r: 22, t: 20, b: 52 };
     const wrap = h('div', 'svgwrap', null, left);
     const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'dgm chart', role: 'img', 'aria-label': spec.title || '图表' }, wrap);
+    if (spec.halo) svg.classList.add('halo');
     svg.style.setProperty('--minw', Math.min(W, 760) + 'px'); h('p', 'swipe', '← 图较宽，可左右滑动 →', left);
     let sel = null, res = null;
     function ticks(min, max, n) { if (!(max - min > 1e-12) || !Number.isFinite(max - min)) return Number.isFinite(min) ? [+min.toFixed(10)] : []; const step0 = (max - min) / n, p = Math.pow(10, Math.floor(Math.log10(step0))), f = step0 / p, st = (f < 1.5 ? 1 : f < 3.5 ? 2 : f < 7.5 ? 5 : 10) * p; const out = []; for (let v = Math.ceil(min / st) * st, k = 0; v <= max + 1e-9 && k < 200; v += st, k++) out.push(+v.toFixed(10)); return out; }
@@ -331,7 +332,7 @@
       const body = s('g', { 'clip-path': `url(#${clipId})` }, svg);
       vl.forEach(v => { s('line', { x1: X(v.x), x2: X(v.x), y1: M.t, y2: H - M.b, class: 'ref' }, body); if (v.label) svgText(body, X(v.x) + 4, M.t + 14, v.label, 12, 'reflabel', 'start'); });
       hl.forEach(v => { s('line', { x1: M.l, x2: W - M.r, y1: Y(v.y), y2: Y(v.y), class: 'ref' }, body); if (v.label) { if (v.x != null) svgText(body, X(v.x), Y(v.y) - 5, v.label, 12, 'reflabel', 'start'); else svgText(body, W - M.r - 4, Y(v.y) - 5, v.label, 12, 'reflabel', 'end'); } });
-      (res.bands || spec.bands || []).forEach(b => { s('rect', { x: X(b.x0), y: M.t, width: Math.max(0, X(b.x1) - X(b.x0)), height: H - M.t - M.b, class: 'band' }, body); if (b.label) svgText(body, X((b.x0 + b.x1) / 2), M.t + 14, b.label, 12, 'reflabel'); });
+      (res.bands || spec.bands || []).forEach(b => { s('rect', { x: X(b.x0), y: M.t, width: Math.max(0, X(b.x1) - X(b.x0)), height: H - M.t - M.b, class: 'band' + (b.strong ? ' strong' : '') }, body); if (b.label) svgText(body, X((b.x0 + b.x1) / 2), M.t + 14, b.label, 12, 'reflabel'); });
       const lblGroup = s('g', null, svg);
       series.forEach((sr, i) => {
         const g = s('g', { class: 'series' + (sel === 's:' + sr.id ? ' sel' : ''), 'data-id': sr.id, 'data-kind': 'series', tabindex: 0, role: 'button', 'aria-label': sr.label }, body);
@@ -340,8 +341,9 @@
         const p = s('path', { d, class: 'line', stroke: sr.color || `var(--c${i % 5})` }, g);
         if (sr.dashed) p.setAttribute('stroke-dasharray', '7 5');
         const last = sr.pts[sr.pts.length - 1], first = sr.pts[0];
-        const lp = sr.labelAt === 'start' ? first : last;
-        const anchor = sr.labelAt === 'start' ? 'start' : 'end';
+        const numAt = typeof sr.labelAt === 'number'; // numeric labelAt = data x near which the label starts (rightwards)
+        const lp = numAt ? sr.pts.reduce((a, b) => (Math.abs(b[0] - sr.labelAt) < Math.abs(a[0] - sr.labelAt) ? b : a)) : (sr.labelAt === 'start' ? first : last);
+        const anchor = (numAt || sr.labelAt === 'start') ? 'start' : 'end';
         const t = svgText(lblGroup, Math.min(W - M.r - 4, Math.max(M.l + 4, X(lp[0]) + (anchor === 'end' ? -6 : 6))), Y(lp[1]) + (sr.labelDy != null ? sr.labelDy : -8), sr.label, 13, 'slabel', anchor); t.style.fill = sr.color || `var(--c${i % 5})`;
         const act = () => { sel = 's:' + sr.id; fillPanel(panel, sr, { kindLabel: '曲线/数据' }); draw(); };
         g.onclick = act; g.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); act(); } };
