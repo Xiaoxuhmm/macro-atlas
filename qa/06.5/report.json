@@ -1,0 +1,288 @@
+{
+  "id": "06.5",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=06.5#/06.5",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "钉住下的央行资产负债表（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "三角与三个“角点”制度",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "央行想把 i 设在哪里？无套利利率、资本流向与被迫的外汇操作",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "钉住下的实际汇率漂移（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "一代模型：储备路径与攻击时点（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "影子汇率与平价：交点就是攻击时点（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "短期预期贬值折成的年化率：简单与复利口径（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "二代模型：防守成本 C(q) 与放弃成本 V（示意，h = 1/12，一个月）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "三案例在三角中的位置（本页定位，非因果）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "英镑对马克（DM/£，月度）：1990-10 至 1992-12",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "泰铢/美元（THB/USD，日度）：1996-01 至 1998-12",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "EUR/CHF（日度，交叉计算）：2011-08 至 2015-03",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "e 的变动与本币价值的变动：同一件事的两种读法",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "松动三角的四个办法：作用在哪里，代价是什么",
+          "kind": "diagram",
+          "clicked": 20,
+          "uniquePanels": 20,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：承诺、套利与储备三者如何相互约束",
+        "2. 制度谱系与央行资产负债表：钉住意味着货币量被动内生",
+        "3. 不可能三角：为什么可信钉住、资本自由流动与独立货币政策不可兼得",
+        "4. 钉住的宏观面：LM 内生、实际汇率漂移与储备动机",
+        "5. 投机攻击：为什么理性的攻击发生在储备耗尽之前",
+        "6. 三个核实案例：英国 1992、泰国 1997、瑞士 2015",
+        "7. 松动三角与制度选择：权衡，而不是答案",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 26351
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "钉住下的央行资产负债表（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "三角与三个“角点”制度",
+          "kind": "diagram",
+          "clicked": 12,
+          "uniquePanels": 12,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "央行想把 i 设在哪里？无套利利率、资本流向与被迫的外汇操作",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "钉住下的实际汇率漂移（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "一代模型：储备路径与攻击时点（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "影子汇率与平价：交点就是攻击时点（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "短期预期贬值折成的年化率：简单与复利口径（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "二代模型：防守成本 C(q) 与放弃成本 V（示意，h = 1/12，一个月）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "三案例在三角中的位置（本页定位，非因果）",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "英镑对马克（DM/£，月度）：1990-10 至 1992-12",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "泰铢/美元（THB/USD，日度）：1996-01 至 1998-12",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "EUR/CHF（日度，交叉计算）：2011-08 至 2015-03",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "e 的变动与本币价值的变动：同一件事的两种读法",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "松动三角的四个办法：作用在哪里，代价是什么",
+          "kind": "diagram",
+          "clicked": 20,
+          "uniquePanels": 20,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：承诺、套利与储备三者如何相互约束",
+        "2. 制度谱系与央行资产负债表：钉住意味着货币量被动内生",
+        "3. 不可能三角：为什么可信钉住、资本自由流动与独立货币政策不可兼得",
+        "4. 钉住的宏观面：LM 内生、实际汇率漂移与储备动机",
+        "5. 投机攻击：为什么理性的攻击发生在储备耗尽之前",
+        "6. 三个核实案例：英国 1992、泰国 1997、瑞士 2015",
+        "7. 松动三角与制度选择：权衡，而不是答案",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 26351
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "06.1",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=06.1#/06.1",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：六笔跨境交易在两侧的记录",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 7,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：CA 恒等于 S − I",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：私人与政府净借出怎样合成 CA",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：对账——CA 赤字而 N 改善",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "算术稳态参考：持续 CA 占比下 N/GDP 的水平",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "美国 2016–2025：CA、FA、估值及其他变动 V 与 NIIP 变动",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "五国 CA 占 GDP 比率（2000–2025）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "五国 NIIP 占 GDP 比率（2000–2025）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "日本 2000–2025：商品与服务净额 NX、净初次收入 NPI 与经常账户 CA",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：一笔跨境交易，两处记录，一个存量",
+        "2. 复式记账：一笔交易为什么出现两次",
+        "3. CA ≡ S − I：会计约束，不是因果",
+        "4. 流量累积成存量：NIIP 的变动 = 金融账户 + 估值",
+        "5. 真实数据：美国与五国，以及数据版本",
+        "6. 误区、反例与这套账不能回答的问题",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 23189
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：六笔跨境交易在两侧的记录",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 7,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：CA 恒等于 S − I",
+          "kind": "diagram",
+          "clicked": 21,
+          "uniquePanels": 21,
+          "controls": 6,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：私人与政府净借出怎样合成 CA",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "例（示意）：对账——CA 赤字而 N 改善",
+          "kind": "diagram",
+          "clicked": 15,
+          "uniquePanels": 15,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "算术稳态参考：持续 CA 占比下 N/GDP 的水平",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "美国 2016–2025：CA、FA、估值及其他变动 V 与 NIIP 变动",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "五国 CA 占 GDP 比率（2000–2025）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "五国 NIIP 占 GDP 比率（2000–2025）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "日本 2000–2025：商品与服务净额 NX、净初次收入 NPI 与经常账户 CA",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：一笔跨境交易，两处记录，一个存量",
+        "2. 复式记账：一笔交易为什么出现两次",
+        "3. CA ≡ S − I：会计约束，不是因果",
+        "4. 流量累积成存量：NIIP 的变动 = 金融账户 + 估值",
+        "5. 真实数据：美国与五国，以及数据版本",
+        "6. 误区、反例与这套账不能回答的问题",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 23189
+    }
+  }
+}

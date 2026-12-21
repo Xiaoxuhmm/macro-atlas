@@ -1,0 +1,296 @@
+{
+  "id": "06.3",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=06.3#/06.3",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（两个视图）",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 30,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "同一变动的四种读法（方向换算）",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "实际汇率的变化 = 名义贬值 + 外国通胀 − 本国通胀",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "相对 PPP：通胀差推动 e（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "日元—美元：名义汇率 e 与相对 PPP 隐含值（1957–2024，年均）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "日元—美元双边实际汇率 Q（2010 = 100；↑ = 日元实际贬值）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "CIP：远期报价偏离无套利值时的无风险利润（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "UIP 的价格形式：本币利率与现价汇率（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "RIP：实际利差与预期实际汇率变化（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "日元融资套息：回报随期末汇率变化（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "套息头寸的“积累—平仓”回路",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "利差三组（固定阈值）：平均贬值 vs UIP 要求（9 个货币 × 月，2000-01 至 2026-10）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "“为什么斜率可以为负”：Fama 回归斜率的方差分解（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "日元兑美元（日度，2024）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "日元融资套息的累积回报 cr′（政策利率口径模拟，2017-01 起）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：汇率被什么锚定、被什么推动",
+        "2. 名义汇率、实际汇率与报价方向",
+        "3. 购买力平价：长期的锚，不是日常的规律",
+        "4. 抛补利率平价（CIP）：用远期锁汇后的无套利条件",
+        "5. 非抛补利率平价（UIP）：利差与预期贬值，以及“加息使本币即刻升值”",
+        "6. 实际利率平价（RIP）：UIP 加实际汇率恒等式",
+        "7. 套息交易：平均赚票息，偶尔被汇率吃掉",
+        "8. UIP 之谜与“汇率难预测”：数据说了什么、没说什么",
+        "9. 真实案例：2024 年 7–8 月日元套息平仓",
+        "10. 常见误区与模型解释不了的事",
+        "11. 关系总表与因果链",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 35974
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览（两个视图）",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 30,
+          "controls": 0,
+          "layers": 2
+        },
+        {
+          "name": "同一变动的四种读法（方向换算）",
+          "kind": "diagram",
+          "clicked": 7,
+          "uniquePanels": 7,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "实际汇率的变化 = 名义贬值 + 外国通胀 − 本国通胀",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "相对 PPP：通胀差推动 e（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "日元—美元：名义汇率 e 与相对 PPP 隐含值（1957–2024，年均）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "日元—美元双边实际汇率 Q（2010 = 100；↑ = 日元实际贬值）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "CIP：远期报价偏离无套利值时的无风险利润（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "UIP 的价格形式：本币利率与现价汇率（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "RIP：实际利差与预期实际汇率变化（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "日元融资套息：回报随期末汇率变化（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "套息头寸的“积累—平仓”回路",
+          "kind": "diagram",
+          "clicked": 13,
+          "uniquePanels": 13,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "利差三组（固定阈值）：平均贬值 vs UIP 要求（9 个货币 × 月，2000-01 至 2026-10）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "“为什么斜率可以为负”：Fama 回归斜率的方差分解（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "日元兑美元（日度，2024）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "日元融资套息的累积回报 cr′（政策利率口径模拟，2017-01 起）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：汇率被什么锚定、被什么推动",
+        "2. 名义汇率、实际汇率与报价方向",
+        "3. 购买力平价：长期的锚，不是日常的规律",
+        "4. 抛补利率平价（CIP）：用远期锁汇后的无套利条件",
+        "5. 非抛补利率平价（UIP）：利差与预期贬值，以及“加息使本币即刻升值”",
+        "6. 实际利率平价（RIP）：UIP 加实际汇率恒等式",
+        "7. 套息交易：平均赚票息，偶尔被汇率吃掉",
+        "8. UIP 之谜与“汇率难预测”：数据说了什么、没说什么",
+        "9. 真实案例：2024 年 7–8 月日元套息平仓",
+        "10. 常见误区与模型解释不了的事",
+        "11. 关系总表与因果链",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 35974
+    }
+  }
+}

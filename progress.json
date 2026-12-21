@@ -1,146 +1,181 @@
 {
-  "note": "fresh start; legacy/ holds the discarded scaffold. A lesson is 'reviewed' only when BOTH docs/lessons/<id>-review-accuracy*.md and -review-completeness*.md (latest round) say PASS.",
-  "lessons": {
-    "01.3": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/01.3-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/01.3-review-completeness-r2.md",
-      "open_minor": "see r2 reviews; polish pending"
-    },
-    "01.1": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "r2 FAIL (central bank in deficit fork; deposits-before-lending framing) → reworked → independent re-check CONDITIONAL PASS (one wording, fixed by maintainer exactly as specified; docs/lessons/01.1-review-accuracy-r2.md '复核（修正后）')",
-      "completeness": "PASS (r2) docs/lessons/01.1-review-completeness-r2.md",
-      "open_minor": "FIRM_FUND node F says '所有资金先汇到企业'; Q14 option C longer than others; Q14/Q15 'why' slightly unqualified; central bank only a thin node; view 5 crowded; 10+ r2 MINORs in review files"
-    },
-    "01.2": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/01.2-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/01.2-review-completeness-r2.md",
-      "open_minor": "polish pending: r2 MINOR 1–9"
-    },
-    "02.1": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/02.1-review-accuracy-r2.md",
-      "completeness": "r2 FAIL on one hard-coded note → fixed → independent re-check PASS (appended to docs/lessons/02.1-review-completeness-r2.md)",
-      "open_minor": "r2 MINOR lists: glossary vs section 6 wording on paradox of saving; unsupported '1–2期' horizon; 'investment most unstable' overgeneralised; NBER band drawn from quarter starts"
-    },
-    "02.2": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "r2 FAIL on one sentence → fixed → independent re-check confirmed the data; wording then corrected exactly as the re-checker specified (maintainer edit, not re-reviewed beyond that) docs/lessons/02.2-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/02.2-review-completeness-r2.md",
-      "open_minor": "M1–M8 in r2 reviews"
-    },
-    "02.3": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/02.3-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/02.3-review-completeness-r2.md",
-      "open_minor": "polish pending: accuracy r2 MINOR 1–6"
-    },
-    "02.4": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/02.4-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/02.4-review-completeness-r2.md",
-      "open_minor": "edge e5 legend uses 'causal' style for a measurement correspondence; small label collisions at degenerate IS-chart settings; see r2 reviews"
-    },
-    "02.5": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "r2 FAIL (invented Fed History quote; Maiden Lane date) → reworked → independent re-check PASS (docs/lessons/02.5-review-accuracy-r2.md '复核（修正后）')",
-      "completeness": "PASS (r2) docs/lessons/02.5-review-completeness-r2.md",
-      "open_minor": "RPF asset share not cited; SEC order effective date unverified; FCIC page unopenable; pre-crisis LIBOR–OIS level not cited; engine always draws arrowheads"
-    },
-    "03.1": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/03.1-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/03.1-review-completeness-r2.md",
-      "open_minor": "hires-rate definition omits transfers; WS–PS label/line crossings at large z, μ; u≠u_n gap not drawn; see r2 reviews"
-    },
-    "03.2": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/03.2-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/03.2-review-completeness-r2.md",
-      "open_minor": "Friedman PDF is a scanned image (header not machine-checked); fig-03 label placer ~4–7% imperfect at random extremes; no long-run vertical line in fig-04; 1975 u printed 8.47 vs exact 8.475"
-    },
-    "03.3": {
-      "status": "reviewed",
-      "rounds": 3,
-      "accuracy": "PASS (r3) docs/lessons/03.3-review-accuracy-r3.md",
-      "completeness": "PASS (r2) docs/lessons/03.3-review-completeness-r2.md",
-      "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
-    },
-    "03.4": {
-      "status": "reviewed",
-      "rounds": 3,
-      "accuracy": "PASS (r3) docs/lessons/03.4-review-accuracy-r3.md",
-      "completeness": "PASS (r2) docs/lessons/03.4-review-completeness-r2.md",
-      "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
-    },
-    "04.1": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/04.1-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/04.1-review-completeness-r2.md",
-      "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
-    },
-    "04.2": {
-      "status": "reviewed",
-      "rounds": 3,
-      "accuracy": "PASS (r3) docs/lessons/04.2-review-accuracy-r3.md",
-      "completeness": "PASS (r2) docs/lessons/04.2-review-completeness-r2.md",
-      "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
-    },
-    "04.3": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/04.3-review-accuracy-r2.md",
-      "completeness": "PASS (r3) docs/lessons/04.3-review-completeness-r3.md",
-      "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
-    },
-    "04.4": {
-      "status": "reviewed",
-      "rounds": 3,
-      "accuracy": "PASS (r3) docs/lessons/04.4-review-accuracy-r3.md",
-      "completeness": "PASS (r1; text/axis fixes re-checked in accuracy r3) docs/lessons/04.4-review-completeness.md",
-      "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
-    },
-    "05.1": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/05.1-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/05.1-review-completeness-r2.md",
-      "open_minor": "见审查文件；手机宽图需横滑；HPR 图 f<0 时标签压轴标题"
-    },
-    "05.2": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/05.2-review-accuracy-r2.md",
-      "completeness": "PASS (r1) docs/lessons/05.2-review-completeness.md",
-      "open_minor": "手稿与页面部分说明未完全同步（手稿不上页面）；见审查文件"
-    },
-    "05.3": {
-      "status": "reviewed",
-      "rounds": 4,
-      "accuracy": "PASS (r2 唯一 MAJOR 经 r3 复核确认结论、理由已改) docs/lessons/05.3-review-accuracy-r2.md, 05.3-review-r3.md",
-      "completeness": "PASS (r2 唯一 MAJOR=选项长度，r3 复核已解决) docs/lessons/05.3-review-completeness-r2.md",
-      "open_minor": "手机宽图需横滑；生命周期理由修正后未再独立复核（维护者改文字）"
-    },
-    "05.4": {
-      "status": "reviewed",
-      "rounds": 2,
-      "accuracy": "PASS (r2) docs/lessons/05.4-review-accuracy-r2.md",
-      "completeness": "PASS (r2) docs/lessons/05.4-review-completeness-r2.md",
-      "open_minor": "手机宽图需横滑；两处边交叉"
-    }
+ "note": "fresh start; legacy/ holds the discarded scaffold. A lesson is 'reviewed' only when BOTH docs/lessons/<id>-review-accuracy*.md and -review-completeness*.md (latest round) say PASS.",
+ "lessons": {
+  "01.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/01.3-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/01.3-review-completeness-r2.md",
+   "open_minor": "see r2 reviews; polish pending"
   },
-  "glossary": "glossary.js merged from docs/glossary-parts/*; entry accuracy reviewed in docs/glossary-parts/review.md (institution/journal/crisis-facility names partly checked from standard definitions, not individually fetched)"
+  "01.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "r2 FAIL (central bank in deficit fork; deposits-before-lending framing) → reworked → independent re-check CONDITIONAL PASS (one wording, fixed by maintainer exactly as specified; docs/lessons/01.1-review-accuracy-r2.md '复核（修正后）')",
+   "completeness": "PASS (r2) docs/lessons/01.1-review-completeness-r2.md",
+   "open_minor": "FIRM_FUND node F says '所有资金先汇到企业'; Q14 option C longer than others; Q14/Q15 'why' slightly unqualified; central bank only a thin node; view 5 crowded; 10+ r2 MINORs in review files"
+  },
+  "01.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/01.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/01.2-review-completeness-r2.md",
+   "open_minor": "polish pending: r2 MINOR 1–9"
+  },
+  "02.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/02.1-review-accuracy-r2.md",
+   "completeness": "r2 FAIL on one hard-coded note → fixed → independent re-check PASS (appended to docs/lessons/02.1-review-completeness-r2.md)",
+   "open_minor": "r2 MINOR lists: glossary vs section 6 wording on paradox of saving; unsupported '1–2期' horizon; 'investment most unstable' overgeneralised; NBER band drawn from quarter starts"
+  },
+  "02.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "r2 FAIL on one sentence → fixed → independent re-check confirmed the data; wording then corrected exactly as the re-checker specified (maintainer edit, not re-reviewed beyond that) docs/lessons/02.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/02.2-review-completeness-r2.md",
+   "open_minor": "M1–M8 in r2 reviews"
+  },
+  "02.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/02.3-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/02.3-review-completeness-r2.md",
+   "open_minor": "polish pending: accuracy r2 MINOR 1–6"
+  },
+  "02.4": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/02.4-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/02.4-review-completeness-r2.md",
+   "open_minor": "edge e5 legend uses 'causal' style for a measurement correspondence; small label collisions at degenerate IS-chart settings; see r2 reviews"
+  },
+  "02.5": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "r2 FAIL (invented Fed History quote; Maiden Lane date) → reworked → independent re-check PASS (docs/lessons/02.5-review-accuracy-r2.md '复核（修正后）')",
+   "completeness": "PASS (r2) docs/lessons/02.5-review-completeness-r2.md",
+   "open_minor": "RPF asset share not cited; SEC order effective date unverified; FCIC page unopenable; pre-crisis LIBOR–OIS level not cited; engine always draws arrowheads"
+  },
+  "03.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/03.1-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/03.1-review-completeness-r2.md",
+   "open_minor": "hires-rate definition omits transfers; WS–PS label/line crossings at large z, μ; u≠u_n gap not drawn; see r2 reviews"
+  },
+  "03.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/03.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/03.2-review-completeness-r2.md",
+   "open_minor": "Friedman PDF is a scanned image (header not machine-checked); fig-03 label placer ~4–7% imperfect at random extremes; no long-run vertical line in fig-04; 1975 u printed 8.47 vs exact 8.475"
+  },
+  "03.3": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/03.3-review-accuracy-r3.md",
+   "completeness": "PASS (r2) docs/lessons/03.3-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "03.4": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/03.4-review-accuracy-r3.md",
+   "completeness": "PASS (r2) docs/lessons/03.4-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/04.1-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/04.1-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.2": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/04.2-review-accuracy-r3.md",
+   "completeness": "PASS (r2) docs/lessons/04.2-review-completeness-r2.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/04.3-review-accuracy-r2.md",
+   "completeness": "PASS (r3) docs/lessons/04.3-review-completeness-r3.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "04.4": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r3) docs/lessons/04.4-review-accuracy-r3.md",
+   "completeness": "PASS (r1; text/axis fixes re-checked in accuracy r3) docs/lessons/04.4-review-completeness.md",
+   "open_minor": "see review files; includes glossary entries (global glossary.js + per-lesson gloss)"
+  },
+  "05.1": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/05.1-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/05.1-review-completeness-r2.md",
+   "open_minor": "见审查文件；手机宽图需横滑；HPR 图 f<0 时标签压轴标题"
+  },
+  "05.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/05.2-review-accuracy-r2.md",
+   "completeness": "PASS (r1) docs/lessons/05.2-review-completeness.md",
+   "open_minor": "手稿与页面部分说明未完全同步（手稿不上页面）；见审查文件"
+  },
+  "05.3": {
+   "status": "reviewed",
+   "rounds": 4,
+   "accuracy": "PASS (r2 唯一 MAJOR 经 r3 复核确认结论、理由已改) docs/lessons/05.3-review-accuracy-r2.md, 05.3-review-r3.md",
+   "completeness": "PASS (r2 唯一 MAJOR=选项长度，r3 复核已解决) docs/lessons/05.3-review-completeness-r2.md",
+   "open_minor": "手机宽图需横滑；生命周期理由修正后未再独立复核（维护者改文字）"
+  },
+  "05.4": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/05.4-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/05.4-review-completeness-r2.md",
+   "open_minor": "手机宽图需横滑；两处边交叉"
+  },
+  "06.1": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r2 + r3 定向) docs/lessons/06.1-review-accuracy-r2.md, 06.1-review-r3.md",
+   "completeness": "PASS (r2) docs/lessons/06.1-review-completeness-r2.md",
+   "open_minor": "见审查文件；手机宽图需横滑；pit 节以表格开头；个别标签贴线。r3 后维护者把 FRED 来源里私人/政府序列标注对调并改 ca 舍入（−3.825%），未再复审"
+  },
+  "06.2": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/06.2-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/06.2-review-completeness-r2.md",
+   "open_minor": "见审查文件；r2 后又做了一轮次要问题收尾修复（含 stop 节折叠、标签位置、包络推导措辞），该收尾未再经独立复审；OECD-38 与 IMF 版本日仅二手核对；小写变量符号因引擎 glText 过滤无 tooltip；文献仅摘要级"
+  },
+  "06.3": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/06.3-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/06.3-review-completeness-r2.md",
+   "open_minor": "见审查文件；r2 后做了次要收尾（粗体含星号、cr′ 近似、测验 13/14、Froot–Thaler 书目经 Crossref 核实）未再独立复审；无 CIP 真实数据；文献仅书目/摘要级；fig-15 个别标签偏离圆点"
+  },
+  "06.4": {
+   "status": "reviewed",
+   "rounds": 3,
+   "accuracy": "PASS (r2 + r3 定向) docs/lessons/06.4-review-accuracy-r2.md, 06.4-review-r3.md",
+   "completeness": "PASS (r2) docs/lessons/06.4-review-completeness-r2.md",
+   "open_minor": "见 06.4-review-r3.md 的 6 条 MINOR；手稿缺 §7（误解/反例）但正文有引用；(Y,i) 图 B 点在 15/150 组合隐含 |Δe|=60–70% 无提示；真实数据窗口仅 2000–2012"
+  },
+  "06.5": {
+   "status": "reviewed",
+   "rounds": 2,
+   "accuracy": "PASS (r2) docs/lessons/06.5-review-accuracy-r2.md",
+   "completeness": "PASS (r2) docs/lessons/06.5-review-completeness-r2.md",
+   "open_minor": "见审查文件；r2 的 1 MAJOR（peg 节“μ 是 Q 漂移的抽象”混淆两类压力）及 h/φ gloss 由维护者文字修正，未再独立复审；英国 1992-09 加息仅二手报道；IEO 链接为首页；NBER 链接未能复取"
+  }
+ },
+ "glossary": "glossary.js merged from docs/glossary-parts/*; entry accuracy reviewed in docs/glossary-parts/review.md (institution/journal/crisis-facility names partly checked from standard definitions, not individually fetched)"
 }

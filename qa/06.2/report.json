@@ -1,0 +1,306 @@
+{
+  "id": "06.2",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=06.2#/06.2",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 30,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "净流不变，总流可以任意变化（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国：总流入、总流出与 CA（2003–2024 逐年）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "第一期的投资 I 与储蓄 S 随世界实际利率变化（示意）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "23 国平衡样本的 b_FH：随窗口大幅变化",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "2010–19 平衡样本的横截面：储蓄率与投资率",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "稳态 CA/Y = g·NIIP/Y（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "各收入组的 CA/GDP：净流方向与新古典预测对照",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "三个命题：预测、观察与解释假说",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国 10 年期 TIPS 实际收益率（年均，FRED DFII10）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "两个集团的世界：储蓄偏好上升如何压低出清利率（模型示意）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "突然中断的账务（示意）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "泰国：总流入、CA 与储备（十亿美元）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "突然中断的两条正反馈",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "泰国：银行对私人部门信贷/GDP（选定年份）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "银行净值与本币贬值幅度（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：谁在流动、为什么流动、流动会怎样结束",
+        "2. 净流与总流：同一个 CA，可以对应很不同的流动",
+        "3. 储蓄与投资为何不相等：两期小国模型",
+        "4. Feldstein–Horioka 之谜：投资率与储蓄率为何同动",
+        "5. 资本流向哪里：Lucas 悖论与全球储蓄过剩",
+        "6. 突然中断：总流入骤降时账务怎样平衡",
+        "7. 资本流入如何改变国内金融：信贷、错配与逆转",
+        "8. 常见误解、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 33437
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 30,
+          "uniquePanels": 30,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "净流不变，总流可以任意变化（示意）",
+          "kind": "diagram",
+          "clicked": 11,
+          "uniquePanels": 11,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "美国：总流入、总流出与 CA（2003–2024 逐年）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "第一期的投资 I 与储蓄 S 随世界实际利率变化（示意）",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "23 国平衡样本的 b_FH：随窗口大幅变化",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "2010–19 平衡样本的横截面：储蓄率与投资率",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "稳态 CA/Y = g·NIIP/Y（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "各收入组的 CA/GDP：净流方向与新古典预测对照",
+          "kind": "chart",
+          "clicked": 4,
+          "uniquePanels": 4,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "三个命题：预测、观察与解释假说",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国 10 年期 TIPS 实际收益率（年均，FRED DFII10）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "两个集团的世界：储蓄偏好上升如何压低出清利率（模型示意）",
+          "kind": "chart",
+          "clicked": 5,
+          "uniquePanels": 5,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "突然中断的账务（示意）",
+          "kind": "diagram",
+          "clicked": 9,
+          "uniquePanels": 9,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "泰国：总流入、CA 与储备（十亿美元）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "突然中断的两条正反馈",
+          "kind": "diagram",
+          "clicked": 19,
+          "uniquePanels": 19,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "泰国：银行对私人部门信贷/GDP（选定年份）",
+          "kind": "chart",
+          "clicked": 1,
+          "uniquePanels": 1,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "银行净值与本币贬值幅度（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：谁在流动、为什么流动、流动会怎样结束",
+        "2. 净流与总流：同一个 CA，可以对应很不同的流动",
+        "3. 储蓄与投资为何不相等：两期小国模型",
+        "4. Feldstein–Horioka 之谜：投资率与储蓄率为何同动",
+        "5. 资本流向哪里：Lucas 悖论与全球储蓄过剩",
+        "6. 突然中断：总流入骤降时账务怎样平衡",
+        "7. 资本流入如何改变国内金融：信贷、错配与逆转",
+        "8. 常见误解、反例与模型解释不了的事",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 33437
+    }
+  }
+}

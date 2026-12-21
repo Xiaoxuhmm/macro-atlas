@@ -455,7 +455,7 @@
     if (L.sources) {
       const q = h('section', 'sec', null, root); q.id = 'sec-sources'; h('h2', null, '数据与来源', q);
       const u = h('ul', 'sources', null, q);
-      L.sources.forEach(r => { const li = h('li', null, null, u); const a = h('a', null, r.label, li); a.href = r.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; if (r.note) h('small', 'muted', ' — ' + r.note, li); });
+      L.sources.forEach(r => { const li = h('li', null, null, u); if (r.url) { const a = h('a', null, r.label, li); a.href = r.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; } else { h('span', null, r.label, li); } if (r.note) h('small', 'muted', ' — ' + r.note, li); });
     }
     if (L.related && L.related.length) {
       const q = h('section', 'sec', null, root); h('h2', null, '相关课程', q); const r = h('div', 'links', null, q);

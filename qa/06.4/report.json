@@ -1,0 +1,264 @@
+{
+  "id": "06.4",
+  "url": "file:///Users/xiaoxuli/src/macro-atlas/index.html?load=06.4#/06.4",
+  "viewports": {
+    "desktop": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 26,
+          "uniquePanels": 26,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "开放商品市场：进口漏出与 NX",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "NX 对实际汇率的反应（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "10% 实际贬值后的 NX 路径（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "UIP 下的汇率（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "开放经济的 IS–LM：(Y, i) 平面（示意；实线冲击前，虚线冲击后）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "浮动汇率下的传导（A 闭合）与三种制度对照",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "乘数怎样随视野 H 变化（精确数值解，示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "财政冲击 ΔG 对 ΔY 的影响（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "货币冲击 ΔM^s 对 ΔY 的影响（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "中期实际汇率对财政扩张的反应（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "美元广义实际有效汇率（BIS，季度均值，2000–2012）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国 NX/GDP（BEA，季调年率，2000–2012）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440,
+      "h2": [
+        "1. 整体地图：政策怎样经利率、汇率与净出口回到产出",
+        "2. 开放经济的商品市场：NX、实际汇率与进口漏出",
+        "3. Marshall–Lerner 条件：贬值什么时候改善 NX",
+        "4. J 曲线：贬值之后 NX 为什么先恶化",
+        "5. UIP：利率怎样决定汇率（以及“e^e 固定”意味着什么）",
+        "6. 浮动汇率：财政与货币政策怎样传导",
+        "7. 固定汇率与静态预期：两个极端的结论",
+        "8. 中期桥接：Y 回到自然产出之后，财政扩张的净效应",
+        "9. 真实数据：美元实际贬值之后，美国 NX/GDP 做了什么（2000–2012）",
+        "10. 误区、反例与模型解释不了的事",
+        "11. 关系总表与因果链",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 22896
+    },
+    "mobile": {
+      "consoleErrors": [],
+      "issues": [],
+      "figs": [
+        {
+          "name": "本课系统总览",
+          "kind": "diagram",
+          "clicked": 26,
+          "uniquePanels": 26,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "开放商品市场：进口漏出与 NX",
+          "kind": "diagram",
+          "clicked": 14,
+          "uniquePanels": 14,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "NX 对实际汇率的反应（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "10% 实际贬值后的 NX 路径（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "UIP 下的汇率（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 5,
+          "layers": 0
+        },
+        {
+          "name": "开放经济的 IS–LM：(Y, i) 平面（示意；实线冲击前，虚线冲击后）",
+          "kind": "chart",
+          "clicked": 8,
+          "uniquePanels": 8,
+          "controls": 3,
+          "layers": 0
+        },
+        {
+          "name": "浮动汇率下的传导（A 闭合）与三种制度对照",
+          "kind": "diagram",
+          "clicked": 16,
+          "uniquePanels": 16,
+          "controls": 4,
+          "layers": 0
+        },
+        {
+          "name": "乘数怎样随视野 H 变化（精确数值解，示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 1,
+          "layers": 0
+        },
+        {
+          "name": "财政冲击 ΔG 对 ΔY 的影响（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "货币冲击 ΔM^s 对 ΔY 的影响（示意）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "中期实际汇率对财政扩张的反应（示意）",
+          "kind": "chart",
+          "clicked": 2,
+          "uniquePanels": 2,
+          "controls": 2,
+          "layers": 0
+        },
+        {
+          "name": "美元广义实际有效汇率（BIS，季度均值，2000–2012）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        },
+        {
+          "name": "美国 NX/GDP（BEA，季调年率，2000–2012）",
+          "kind": "chart",
+          "clicked": 3,
+          "uniquePanels": 3,
+          "controls": 0,
+          "layers": 0
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390,
+      "h2": [
+        "1. 整体地图：政策怎样经利率、汇率与净出口回到产出",
+        "2. 开放经济的商品市场：NX、实际汇率与进口漏出",
+        "3. Marshall–Lerner 条件：贬值什么时候改善 NX",
+        "4. J 曲线：贬值之后 NX 为什么先恶化",
+        "5. UIP：利率怎样决定汇率（以及“e^e 固定”意味着什么）",
+        "6. 浮动汇率：财政与货币政策怎样传导",
+        "7. 固定汇率与静态预期：两个极端的结论",
+        "8. 中期桥接：Y 回到自然产出之后，财政扩张的净效应",
+        "9. 真实数据：美元实际贬值之后，美国 NX/GDP 做了什么（2000–2012）",
+        "10. 误区、反例与模型解释不了的事",
+        "11. 关系总表与因果链",
+        "测验",
+        "数据与来源",
+        "相关课程"
+      ],
+      "words": 22896
+    }
+  }
+}
